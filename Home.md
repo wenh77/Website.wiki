@@ -1,5 +1,5 @@
 
-[``Bio``](https://github.com/wenh77/Website/wiki/Bio)  [``Research``](https://github.com/wenh77/Website/wiki/Research)   ``Publications``  [``Contact``](https://github.com/wenh77/Website/wiki/Contact)
+[``Bio``](https://github.com/wenh77/Website/wiki/Bio)  [``Research``](https://github.com/wenh77/Website/wiki/Research)   [``Publications``](https://github.com/wenh77/Website/wiki/Publications)   [``Contact``](https://github.com/wenh77/Website/wiki/Contact)
 
 ***
 <img align="right" height="150" src="https://github.com/wenh77/Website/blob/main/docs/photo2%5B2%5D.jpg">
