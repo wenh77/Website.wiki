@@ -4,6 +4,7 @@ I am working at the [CSE](https://www.cse.unsw.edu.au/), [UNSW](http://www.cse.u
 * [Bio](https://github.com/wenh77/Website/wiki/Bio)
 * Research 
 * Publications
+* [Contact](https://github.com/wenh77/Website/wiki/Contact)
 
 
 ***
