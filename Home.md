@@ -3,7 +3,7 @@ I am working at the [CSE](https://www.cse.unsw.edu.au/), [UNSW](http://www.cse.u
 ***
 * Research 
 * Publications
-* Bio
+* [Bio](https://github.com/wenh77/Website/wiki/Bio)
 
 ***
 ### NEWS:
