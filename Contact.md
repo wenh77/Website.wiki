@@ -1,3 +1,5 @@
+[``Home``](https://github.com/wenh77/Website/wiki)  [``Bio``](https://github.com/wenh77/Website/wiki/Bio) ``Research``   ``Publications`` 
+
 ## Contact information
 
 Dr. Wen Hu
