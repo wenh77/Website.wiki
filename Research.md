@@ -1,5 +1,6 @@
-[``Home``](https://github.com/wenh77/Website/wiki) [``Bio``](https://github.com/wenh77/Website/wiki/Bio)    ``Publications``  [``Contact``](https://github.com/wenh77/Website/wiki/Contact)
+[``Home``](https://github.com/wenh77/Website/wiki) [``Bio``](https://github.com/wenh77/Website/wiki/Bio)    [``Publications``](https://github.com/wenh77/Website/wiki/Publications)  [``Contact``](https://github.com/wenh77/Website/wiki/Contact)
 
+***
 ## Research Interests:
 
 * Cyber Physical Systems and Internet of Things
