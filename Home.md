@@ -1,1 +1,1 @@
-Welcome to the Website wiki!
+I am working at the CSE, UNSW as an associate professor. My official website is available here. Before this, I spent fantastic eight years at CSIRO Digital Productivity Flagship as a principal research scientist and research project and team leader in beautiful Brisbane.
