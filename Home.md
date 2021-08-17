@@ -1,6 +1,10 @@
 I am working at the [CSE](https://www.cse.unsw.edu.au/), [UNSW](http://www.cse.unsw.edu.au/) as an associate professor. My official website is available [here](https://research.unsw.edu.au/people/associate-professor-wen-hu). Before this, I spent fantastic eight years at [CSIRO](https://www.csiro.au) Digital Productivity Flagship as a principal research scientist and research project and team leader in beautiful Brisbane.
 
 ***
+* Research 
+* Publications
+* 
+***
 ### NEWS:
 1. 10/08/2021: Technical Program Committee member of the  [21st ACM/IEEE IPSN](http://ipsn.acm.org/2022).
 1. 07/08/2021: Paper accepted by ACM Mobicom 2021.  ''Seirios: Leveraging Multiple Channels for LoRaWAN Indoor and Outdoor Localization'', J. Liu, J. Gao, S. Jha, and _**W. Hu**_, In the 27th ACM/SIGMOBILE Annual International Conference on Mobile Computing and Networking (MobiCOM) 2021, New Orleans, United States. (12 pages) CORE: A*. 
