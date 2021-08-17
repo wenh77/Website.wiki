@@ -1,3 +1,6 @@
+[``Home``](https://github.com/wenh77/Website/wiki) [``Bio``](https://github.com/wenh77/Website/wiki/Bio)  [``Research``](https://github.com/wenh77/Website/wiki/Research)   [  [``Contact``](https://github.com/wenh77/Website/wiki/Contact)
+
+***
 ## Here is the [citation report](http://www.cse.unsw.edu.au/~wenh/citation.txt) (obsolete) of my publications as [Google Scholar](http://scholar.google.com.au/citations?user=LKpTCwkAAAAJ&hl=en)(more recent).
 
 ## Select Recent (last 5 years) Publications
