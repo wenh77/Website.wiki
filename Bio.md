@@ -1,4 +1,4 @@
-|[Home](https://github.com/wenh77/Website/wiki) | Research |  Publications | [Contact](https://github.com/wenh77/Website/wiki/Contact)|
+[``Home``](https://github.com/wenh77/Website/wiki)  ``Research``  ``Publications``  [``Contact``](https://github.com/wenh77/Website/wiki/Contact)
 
 ***
 
