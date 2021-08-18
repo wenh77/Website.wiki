@@ -6,6 +6,7 @@
 * Cyber Physical Systems and Internet of Things
 * Mobile and Ubiquitous Computing
 * Network and System Security
+* Please [SENS group page](https://github.com/wenh77/sens/wiki) for more details.
 
 
 ## Professional Activities: 
