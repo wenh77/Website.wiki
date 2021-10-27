@@ -5,6 +5,7 @@
 
 ## Select Recent (last 5 years) Publications
 
+1. ``RFaceID: Towards RFID-based Facial Recognition'' Chengwen Luo, Zhongru Yang, Xingyu Feng, Jin Zhang, Hong Jia, Jianqiang Li, Jiawei Wu and Wen Hu. [UbiComp] In The Proceedings of the ACM on Interactive, Mobile, Wearable and Ubiquitous Technologies (IMWUT), UBICOMP 2022, accepted. (12 pages) CORE: A*.
 1. ''[Seirios: Leveraging Multiple Channels for LoRaWAN Indoor and Outdoor Localization](https://arxiv.org/abs/2108.06884)'', J. Liu, J. Gao, S. Jha, and W. Hu, In the 27th ACM/SIGMOBILE Annual International Conference on Mobile Computing and Networking (MobiCOM) 2021, New Orleans, United States. (12 pages) CORE: A*. 
 1. "[SwingNet: A Ubiquitous Fine-Grained Swing Tracking Framework via Neural Architecture Search (NAS) and Adversarial Learning](https://dl.acm.org/doi/abs/10.1145/3478082)", Hong Jia and Wen Hu. Proceedings of the ACM on Interactive, Mobile, Wearable and Ubiquitous Technologies (IMWUT), UBICOMP 2021. (12 pages) CORE: A*.
 1.  ``[A Novel Model-Based Security Scheme for LoRa Key Generation](https://dl.acm.org/doi/abs/10.1145/3412382.3458256)'' J. Gao, W. Xu, S. Kanhere, S. Jha, W. Gong, J. Kim, W. Huang and W. Hu,  ACM/IEEE conference on Information Processing in Sensor Networks (IPSN), Nashville, USA, 2021. CORE: A*, AR: 25%.  (12 pages)  
@@ -42,6 +43,7 @@
 1. Book: “Resource Provisioning and Management in Hybrid Sensor Network”. Wen Hu. Book, LAP LAMBERT Academic Publishing, ISBN: 978-3845409931.
 
 ## Refereed Journal Papers
+1. ``RFaceID: Towards RFID-based Facial Recognition'' Chengwen Luo, Zhongru Yang, Xingyu Feng, Jin Zhang, Hong Jia, Jianqiang Li, Jiawei Wu and Wen Hu. [UbiComp] In The Proceedings of the ACM on Interactive, Mobile, Wearable and Ubiquitous Technologies (IMWUT), UBICOMP 2022, accepted. (12 pages) CORE: A*.
 1. "SwingNet: A Ubiquitous Fine-Grained Swing Tracking Framework via Neural Architecture Search (NAS) and Adversarial Learning", Hong Jia and Wen Hu. Proceedings of the ACM on Interactive, Mobile, Wearable and Ubiquitous Technologies (IMWUT), UBICOMP 2021. (12 pages) 
 1.  "Deep Learning for Radio-based Human Sensing: Recent Advances and Future Directions," I. Nirmal, A. Khamis, M. Hassan, W. Hu and X. Zhu, in IEEE Communications Surveys & Tutorials (COMST), vol. 23, no. 2, pp. 995-1019,  2021,. Impact factor:22.9.
 1. "Gate-ID: WiFi-based Human Identification Irrespective of Walking Directions in Smart Home," Jin Zhang, Bo Wei, Fuxiang Wu, Limeng Dong, Wen Hu, Salil S. Kanhere, Chengwen Luo, Shui Yu, Jun Cheng.  in IEEE Internet of Things Journal, vol. 8, no. 9, pp. 7610-7624, 1 May1, 202. Impact factor: 9.5.
