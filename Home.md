@@ -9,6 +9,7 @@ I am working at the [SENS group](https://github.com/wenh77/sens/wiki), [CSE](htt
 
 ***
 ### NEWS:
+1. .  `12/11/2021`Paper accepted by Computer Communications. ``A differential privacy-based classification system for edge computing in IoT,'' Wanli Xue, Yiran Shen, Chengwen Luo, Weitao Xu, _**Wen Hu**_, Aruna Seneviratne,  Computer Communications, 2021, Impact factor: 3.2
 1.  `27/10/2021` Paper accepted by ACM Ubicomp 2021. ``RFaceID: Towards RFID-based Facial Recognition''
 Chengwen Luo, Zhongru Yang, Xingyu Feng, Jin Zhang, Hong Jia, Jianqiang Li, Jiawei Wu and _**Wen Hu**_.
 [UbiComp] In The Proceedings of the ACM on Interactive, Mobile, Wearable and Ubiquitous Technologies (IMWUT), UBICOMP 2022, accepted. (12 pages) CORE: A*.
