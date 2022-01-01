@@ -5,7 +5,7 @@
 
 ## Select Recent (last 5 years) Publications
 
-1. ``RFaceID: Towards RFID-based Facial Recognition'' Chengwen Luo, Zhongru Yang, Xingyu Feng, Jin Zhang, Hong Jia, Jianqiang Li, Jiawei Wu and Wen Hu. [UbiComp] In The Proceedings of the ACM on Interactive, Mobile, Wearable and Ubiquitous Technologies (IMWUT), UBICOMP 2022, accepted. (12 pages) CORE: A*.
+1. ``[RFaceID: Towards RFID-based Facial Recognition](https://dl.acm.org/doi/10.1145/3494985)'' Chengwen Luo, Zhongru Yang, Xingyu Feng, Jin Zhang, Hong Jia, Jianqiang Li, Jiawei Wu and Wen Hu. In The Proceedings of the ACM on Interactive, Mobile, Wearable and Ubiquitous Technologies (IMWUT), UBICOMP 2022. (12 pages) CORE: A*.
 1. ''[Seirios: Leveraging Multiple Channels for LoRaWAN Indoor and Outdoor Localization](https://arxiv.org/abs/2108.06884)'', J. Liu, J. Gao, S. Jha, and W. Hu, In the 27th ACM/SIGMOBILE Annual International Conference on Mobile Computing and Networking (MobiCOM) 2021, New Orleans, United States. (12 pages) CORE: A*. 
 1. "[SwingNet: A Ubiquitous Fine-Grained Swing Tracking Framework via Neural Architecture Search (NAS) and Adversarial Learning](https://dl.acm.org/doi/abs/10.1145/3478082)", Hong Jia and Wen Hu. Proceedings of the ACM on Interactive, Mobile, Wearable and Ubiquitous Technologies (IMWUT), UBICOMP 2021. (12 pages) CORE: A*.
 1.  ``[A Novel Model-Based Security Scheme for LoRa Key Generation](https://dl.acm.org/doi/abs/10.1145/3412382.3458256)'' J. Gao, W. Xu, S. Kanhere, S. Jha, W. Gong, J. Kim, W. Huang and W. Hu,  ACM/IEEE conference on Information Processing in Sensor Networks (IPSN), Nashville, USA, 2021. CORE: A*, AR: 25%.  (12 pages)  
@@ -26,9 +26,6 @@
 1.  “Kryptein: A Compressive-Sensing-Based Encryption Scheme for the Internet of Things”, ACM/IEEE conference on Information Processing in Sensor Networks (IPSN). Wanli Xue, Chengwen Guo, Guohao Lan, Rajib Rana, Wen Hu and Aruna Seneviratne. Pittsburgh, USA 2017. (12 pages) CORE: A*, AR: 18%.
 1. " VEH-COM:Demodulating Vibration Energy Harvesting for Short Range Communication", Guohao Lan, Weitao Xu,  Sara Hkalifa, Mahbub Hassan and Wen Hu. IEEE International Conference on Pervasive Computing and Communications (PerCOM), Hawaii, USA 2017.  (10  pages) 
 1. “KEH-Gait: Towards a Mobile Healthcare User Authentication System by Kinetic Energy Harvesting”, Weitao Xu, Guohao Lan, Qi Lin, Sara Hkalifa, Neil Bergmann, Mahbub Hassan and Wen Hu.  The Network and Distributed System Security Symposium (NDSS). San Diego, USA 2017.  (15  pages) Acceptance rate: 16%.
-1. "Adaptive sampling by dictionary learning for hyperspectral imaging", Mingrui Yang, Frank De Hoog, Yuqi Fan and Wen Hu.in IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing, vol. 9, no. 9, pp. 4501-4509, Sept. 2016.  ArXiv version. impact factor: 3.0.
-1. "Walkie-Talkie: Motion-Assisted Automatic Key Generation for Secure On-Body Device Communication", Weitao Xu, Girish Revadigar, Chengwen Luo, Neil Bergmann, Wen Hu. ACM/IEEE conference on Information Processing in Sensor Networks (IPSN). Vienna, Austria, April 2016,  (12 pages). Best paper runner-up award. (2 out of 118, 1.6%).
-1. "Sensor-assisted Face Recognition System on Smart Glass via Multi-view Sparse Representation Classification", Weitao Xu, Yiran Shen, Neil Bergmann, Wen Hu, ACM/IEEE conference on Information Processing in Sensor Networks (IPSN). Vienna, Austria, April 2016, Acceptance rate: 20% (12 pages).
 
 ## Patents, IETF Internet Drafts and Books/Book Chapters 
 1. Patent: “Energy harvesting for sensor systems”, M. Hassan, W. Hu, S, Khalifa, A. Seneviratne. PCT/AU2017/050225.
@@ -44,7 +41,7 @@
 
 ## Refereed Journal Papers
 1. .  ``[A differential privacy-based classification system for edge computing in IoT](https://www.sciencedirect.com/science/article/abs/pii/S0140366421004187),'' Wanli Xue, Yiran Shen, Chengwen Luo, Weitao Xu, _**Wen Hu**_, Aruna Seneviratne,  Computer Communications, 2021, Impact factor: 3.2.
-1. ``RFaceID: Towards RFID-based Facial Recognition'' Chengwen Luo, Zhongru Yang, Xingyu Feng, Jin Zhang, Hong Jia, Jianqiang Li, Jiawei Wu and Wen Hu. [UbiComp] In The Proceedings of the ACM on Interactive, Mobile, Wearable and Ubiquitous Technologies (IMWUT), UBICOMP 2022, accepted. (12 pages) CORE: A*.
+1. ``[RFaceID: Towards RFID-based Facial Recognition](https://dl.acm.org/doi/10.1145/3494985)'' Chengwen Luo, Zhongru Yang, Xingyu Feng, Jin Zhang, Hong Jia, Jianqiang Li, Jiawei Wu and Wen Hu. In The Proceedings of the ACM on Interactive, Mobile, Wearable and Ubiquitous Technologies (IMWUT), UBICOMP 2022, accepted. (12 pages) CORE: A*.
 1. "SwingNet: A Ubiquitous Fine-Grained Swing Tracking Framework via Neural Architecture Search (NAS) and Adversarial Learning", Hong Jia and Wen Hu. Proceedings of the ACM on Interactive, Mobile, Wearable and Ubiquitous Technologies (IMWUT), UBICOMP 2021. (12 pages) 
 1.  "Deep Learning for Radio-based Human Sensing: Recent Advances and Future Directions," I. Nirmal, A. Khamis, M. Hassan, W. Hu and X. Zhu, in IEEE Communications Surveys & Tutorials (COMST), vol. 23, no. 2, pp. 995-1019,  2021,. Impact factor:22.9.
 1. "Gate-ID: WiFi-based Human Identification Irrespective of Walking Directions in Smart Home," Jin Zhang, Bo Wei, Fuxiang Wu, Limeng Dong, Wen Hu, Salil S. Kanhere, Chengwen Luo, Shui Yu, Jun Cheng.  in IEEE Internet of Things Journal, vol. 8, no. 9, pp. 7610-7624, 1 May1, 202. Impact factor: 9.5.
