@@ -11,8 +11,8 @@ I am working at the [SENS group](https://github.com/wenh77/sens/wiki), [CSE](htt
 ### NEWS:
 1.  `24/12/2021` A new ARC Discovery Project proposal on ``[mmWave hand gesture sensor networks](https://dataportal.arc.gov.au/NCGP/Web/Grant/Grant/DP220101187)'' has been granted. The project is based on our preliminary work [RFWash](https://dl.acm.org/doi/10.1145/3384419.3430733) published in ACM SenSys 2020. 
 1.  `01/12/2021` Professor promotion has been approved. 
-1.  `12/11/2021`Paper accepted by Computer Communications. ``A differential privacy-based classification system for edge computing in IoT,'' Wanli Xue, Yiran Shen, Chengwen Luo, Weitao Xu, _**Wen Hu**_, Aruna Seneviratne,  Computer Communications, 2021, Impact factor: 3.2
-1.  `27/10/2021` Paper accepted by ACM Ubicomp 2021. ``RFaceID: Towards RFID-based Facial Recognition''
+1.  `12/11/2021`Paper accepted by Computer Communications. ``[A differential privacy-based classification system for edge computing in IoT](https://www.sciencedirect.com/science/article/abs/pii/S0140366421004187),'' Wanli Xue, Yiran Shen, Chengwen Luo, Weitao Xu, _**Wen Hu**_, Aruna Seneviratne,  Computer Communications, 2021, Impact factor: 3.2
+1.  `27/10/2021` Paper accepted by ACM Ubicomp 2022. ``[RFaceID: Towards RFID-based Facial Recognition](https://dl.acm.org/doi/10.1145/3494985)''
 Chengwen Luo, Zhongru Yang, Xingyu Feng, Jin Zhang, Hong Jia, Jianqiang Li, Jiawei Wu and _**Wen Hu**_.
 [UbiComp] In The Proceedings of the ACM on Interactive, Mobile, Wearable and Ubiquitous Technologies (IMWUT), UBICOMP 2022, accepted. (12 pages) CORE: A*.
 1. `15/09/2021` New PhD student Jiawei Hu started. 
