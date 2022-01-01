@@ -21,11 +21,11 @@
 * ARC Discovery Project grant 2021 on ''Energy-Efficient Human-Sensing with Photovoltaic Internet-of-Things'', Chief Investigator, ~$340,000 (ARC)  over three years.
 * Future Food Systems CRC project on  ``IoT for smart indoor farming', Lead Chief Investigator, ~$1,000,000 over five years.
 * ARC   linkage project grant 2018 on ''Developing A Smart Farming Oriented Secure Data Infrastructure'', Chief Investigator, $450,000.00 (ARC) + $~100,000 over three years.  Partner Organisation: TELSOFT PTY LTD and WOOLCONNECT LIMITED.
-* ARC  linkage project grant 2016R1 on "Lightweight security framework for Low-Power Wide-Area Network (LPWAN)." Lead Chief Investigator, $318,000 (ARC) + $150,000 over three years. Partner Organisation: WBS Technology.
-* Innovation Connection fund on “LoRa-based IoT for smart buildings”,  Department of Industry, Innovation and Science 2016, 2017 ($220,000, two stages). Partner Organisation: WBS Technology.
-* Office of the Chief Executive (OCE) Postdoctoral Fellowship Grant on “Compressive Hyperspectral Sensing”, Leading Investigator, CSIRO 2014 ($92,000 x 3 = 276,000)
-* Office of the Chief Executive (OCE) Postdoctoral Fellowship Grant on “Real time Pattern Detection for Flying  Fox Populations”, Co Investigator, CSIRO 2012 ($92,000 x 3 = 276,000)
-* Julius Career Award, Leading Investigator, CSIRO 2012 ($50,000 x 3 = $150,000)
-* Office of the Chief Executive (OCE) Postdoctoral Fellowship Grant on “Distributed Sparse Approximation for Wireless Sensor Perception”, Leading Investigator, CSIRO 2011 ($92,000 x 3 = 276,000)
+* ARC  linkage project grant 2016 on "Lightweight security framework for Low-Power Wide-Area Network (LPWAN)." Lead Chief Investigator, $318,000 (ARC) + $150,000 over three years. Lead Chief Investigator. Partner Organisation: WBS Technology.
+* Innovation Connection fund on “LoRa-based IoT for smart buildings”,  Department of Industry, Innovation and Science 2016, 2017 ($220,000, two stages). Lead Chief Investigator. Partner Organisation: WBS Technology.
+* Office of the Chief Executive (OCE) Postdoctoral Fellowship Grant on “Compressive Hyperspectral Sensing”, Lead Investigator, CSIRO 2014 ($92,000 x 3 = 276,000)
+* Office of the Chief Executive (OCE) Postdoctoral Fellowship Grant on “Real time Pattern Detection for Flying  Fox Populations”, Chief Investigator, CSIRO 2012 ($92,000 x 3 = 276,000)
+* Julius Career Award, Lead Chief Investigator, CSIRO 2012 ($50,000 x 3 = $150,000)
+* Office of the Chief Executive (OCE) Postdoctoral Fellowship Grant on “Distributed Sparse Approximation for Wireless Sensor Perception”, Lead Chief Investigator, CSIRO 2011 ($92,000 x 3 = 276,000)
 
 
