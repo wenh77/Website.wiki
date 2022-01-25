@@ -8,4 +8,4 @@ Hu was a principal research scientist and research project leader at CSIRO Digit
 
 Hu is a senior member of ACM and IEEE, and is an associate editor of ACM TOSN and the general chair of CPS-IoT Week 2020,  as well as serves on the organising and program committees of networking conferences including ACM/IEEE IPSN, ACM SenSys, ACM MobiCOM, ACM MobiSys, ACM/IEEE IOTDI, IEEE ICDCS.
 
-Hu worked as the Chief Scientist (part time) in WBS Tech to commercialise his research results in smart buildings and IoT between 2017 and 2020. 
+Hu actively commerlises his research results in smart buildings and IoT, and his endeavours include working as the Chief Technical Officer (part time) and the Chief Scientist (part time) in Parking Spotz (from 2021) and WBS Tech (2016-2020) respectively.
