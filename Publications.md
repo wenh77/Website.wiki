@@ -40,7 +40,10 @@
 1. Book: “Resource Provisioning and Management in Hybrid Sensor Network”. Wen Hu. Book, LAP LAMBERT Academic Publishing, ISBN: 978-3845409931.
 
 ## Refereed Journal Papers
-1. .  ``[A differential privacy-based classification system for edge computing in IoT](https://www.sciencedirect.com/science/article/abs/pii/S0140366421004187),'' Wanli Xue, Yiran Shen, Chengwen Luo, Weitao Xu, _**Wen Hu**_, Aruna Seneviratne,  Computer Communications, 2021, Impact factor: 3.2.
+1. ``Recognizing hand gestures using solar cells"
+Dong Ma, Guohao Lan, Changshuo Hu, Mahbub Hassan,  _**Wen Hu**_, Mushfika Upama, Ashraf Uddin, and Moustafa Youssef
+IEEE Transactions on Mobile Computing'' IEEE Transactions on Mobile Computing (TMC), 2022. Impact factor: 5.577.
+1.  ``[A differential privacy-based classification system for edge computing in IoT](https://www.sciencedirect.com/science/article/abs/pii/S0140366421004187),'' Wanli Xue, Yiran Shen, Chengwen Luo, Weitao Xu, _**Wen Hu**_, Aruna Seneviratne,  Computer Communications, 2021, Impact factor: 3.2.
 1. ``[RFaceID: Towards RFID-based Facial Recognition](https://dl.acm.org/doi/10.1145/3494985)'' Chengwen Luo, Zhongru Yang, Xingyu Feng, Jin Zhang, Hong Jia, Jianqiang Li, Jiawei Wu and Wen Hu. In The Proceedings of the ACM on Interactive, Mobile, Wearable and Ubiquitous Technologies (IMWUT), UBICOMP 2022, accepted. (12 pages) CORE: A*.
 1. "SwingNet: A Ubiquitous Fine-Grained Swing Tracking Framework via Neural Architecture Search (NAS) and Adversarial Learning", Hong Jia and Wen Hu. Proceedings of the ACM on Interactive, Mobile, Wearable and Ubiquitous Technologies (IMWUT), UBICOMP 2021. (12 pages) 
 1.  "Deep Learning for Radio-based Human Sensing: Recent Advances and Future Directions," I. Nirmal, A. Khamis, M. Hassan, W. Hu and X. Zhu, in IEEE Communications Surveys & Tutorials (COMST), vol. 23, no. 2, pp. 995-1019,  2021,. Impact factor:22.9.
