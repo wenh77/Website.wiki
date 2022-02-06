@@ -40,7 +40,7 @@
 1. Book: “Resource Provisioning and Management in Hybrid Sensor Network”. Wen Hu. Book, LAP LAMBERT Academic Publishing, ISBN: 978-3845409931.
 
 ## Refereed Journal Papers
-1. ``Recognizing hand gestures using solar cells"
+1. ``[Recognizing hand gestures using solar cells](https://www.computer.org/csdl/journal/tm/5555/01/09705168/1AII83RBQGY)"
 Dong Ma, Guohao Lan, Changshuo Hu, Mahbub Hassan,  _**Wen Hu**_, Mushfika Upama, Ashraf Uddin, and Moustafa Youssef
 IEEE Transactions on Mobile Computing'' IEEE Transactions on Mobile Computing (TMC), 2022. Impact factor: 5.577.
 1.  ``[A differential privacy-based classification system for edge computing in IoT](https://www.sciencedirect.com/science/article/abs/pii/S0140366421004187),'' Wanli Xue, Yiran Shen, Chengwen Luo, Weitao Xu, _**Wen Hu**_, Aruna Seneviratne,  Computer Communications, 2021, Impact factor: 3.2.
