@@ -9,9 +9,6 @@ I am working at the [SENS group](https://github.com/wenh77/sens/wiki), [CSE](htt
 
 ***
 ### NEWS:
-1. `25/01/2022` Paper accepted by IEEE Transactions on Mobile Computing (TMC). ``[Recognizing hand gestures using solar cells](https://www.computer.org/csdl/journal/tm/5555/01/09705168/1AII83RBQGY)"
-Dong Ma, Guohao Lan, Changshuo Hu, Mahbub Hassan,  _**Wen Hu**_, Mushfika Upama, Ashraf Uddin, and Moustafa Youssef
-IEEE Transactions on Mobile Computing'' IEEE Transactions on Mobile Computing (TMC), 2022. Impact factor: 5.577.
 1.  `24/12/2021` A new ARC Discovery Project proposal on ``[mmWave hand gesture sensor networks](https://dataportal.arc.gov.au/NCGP/Web/Grant/Grant/DP220101187)'' has been granted. The project is based on our preliminary work [RFWash](https://dl.acm.org/doi/10.1145/3384419.3430733) published in ACM SenSys 2020. 
 1.  `01/12/2021` Professor promotion has been approved. 
 1.  `12/11/2021`Paper accepted by Computer Communications. ``[A differential privacy-based classification system for edge computing in IoT](https://www.sciencedirect.com/science/article/abs/pii/S0140366421004187),'' Wanli Xue, Yiran Shen, Chengwen Luo, Weitao Xu, _**Wen Hu**_, Aruna Seneviratne,  Computer Communications, 2021, Impact factor: 3.2
