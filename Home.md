@@ -9,7 +9,7 @@ I am working at the [SENS group](https://github.com/wenh77/sens/wiki), [CSE](htt
 
 ***
 ### NEWS:
-1.  `24/12/2021` A new equipment grant proposal on [Jetson Nano Developer Kit](https://developer.nvidia.com/embedded/jetson-nano-developer-kit) has been approved by [NVIDIA](https://www.nvidia.com/), which will support our activities in edge AI (Artificial Intelligence of Things).
+1.  `14/03/2021` A new equipment grant proposal on [Jetson Nano Developer Kit](https://developer.nvidia.com/embedded/jetson-nano-developer-kit) has been approved by [NVIDIA](https://www.nvidia.com/), which will support our activities in edge AI (Artificial Intelligence of Things).
 1.  `01/03/2022` Technical Program Committee member of the  [20th ACM SenSys](https://sensys.acm.org/2022/).
 1.  `01/03/2022` Publication co-chair of the  [20th ACM Mobisys](https://www.sigmobile.org/mobisys/2022/).
 1.  `01/03/2022`Paper accepted by IEEE Transactions on Mobile Computing. ``[Recognizing hand gestures using solar cells](https://ieeexplore.ieee.org/document/9705168),'' Dong Ma, Guohao Lan, Changshuo Hu, Mahbub Hassan, _**Wen Hu**_, Mushfika Upama, Ashraf Uddin, and Moustafa Youssef, IEEE Transactions on Mobile Computing, 2022, Impact factor: 5.6
