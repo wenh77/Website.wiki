@@ -9,6 +9,7 @@ I am working at the [SENS group](https://github.com/wenh77/sens/wiki), [CSE](htt
 
 ***
 ### NEWS:
+1. `15/03/2021` Postdoc and PhD student [positions](https://www.linkedin.com/posts/wen-hu-47459653_research-associate-in-mmwave-radar-activity-6909326085549674496-cJWz?utm_source=linkedin_share&utm_medium=member_desktop_web) in mmWave radar-based gesture recognition our group.
 1.  `14/03/2021` A new equipment grant proposal on [Jetson Nano Developer Kit](https://developer.nvidia.com/embedded/jetson-nano-developer-kit) has been approved by [NVIDIA](https://www.nvidia.com/), which will support our activities in edge AI (Artificial Intelligence of Things).
 1.  `01/03/2022` Technical Program Committee member of the  [20th ACM SenSys](https://sensys.acm.org/2022/).
 1.  `01/03/2022` Publication co-chair of the  [20th ACM Mobisys](https://www.sigmobile.org/mobisys/2022/).
