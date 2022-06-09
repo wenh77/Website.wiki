@@ -5,6 +5,7 @@
 
 ## Select Recent (last 5 years) Publications
 
+1.  ``SafeGait: Safeguarding Gait-based Key Generation against Vision-based Side Channel Attack using Conditional Generative Adversarial Network'' Yuezhong Wu, Mahbub Hassan, _**Wen Hu**_, In The Proceedings of the ACM on Interactive, Mobile, Wearable and Ubiquitous Technologies (IMWUT), UBICOMP 2022, accepted. (12 pages) CORE: A*.
 1. ``[RFaceID: Towards RFID-based Facial Recognition](https://dl.acm.org/doi/10.1145/3494985)'' Chengwen Luo, Zhongru Yang, Xingyu Feng, Jin Zhang, Hong Jia, Jianqiang Li, Jiawei Wu and Wen Hu. In The Proceedings of the ACM on Interactive, Mobile, Wearable and Ubiquitous Technologies (IMWUT), UBICOMP 2022. (12 pages) CORE: A*.
 1. ''[Seirios: Leveraging Multiple Channels for LoRaWAN Indoor and Outdoor Localization](https://arxiv.org/abs/2108.06884)'', J. Liu, J. Gao, S. Jha, and W. Hu, In the 27th ACM/SIGMOBILE Annual International Conference on Mobile Computing and Networking (MobiCOM) 2021, New Orleans, United States. (12 pages) CORE: A*. 
 1. "[SwingNet: A Ubiquitous Fine-Grained Swing Tracking Framework via Neural Architecture Search (NAS) and Adversarial Learning](https://dl.acm.org/doi/abs/10.1145/3478082)", Hong Jia and Wen Hu. Proceedings of the ACM on Interactive, Mobile, Wearable and Ubiquitous Technologies (IMWUT), UBICOMP 2021. (12 pages) CORE: A*.
@@ -40,6 +41,7 @@
 1. Book: “Resource Provisioning and Management in Hybrid Sensor Network”. Wen Hu. Book, LAP LAMBERT Academic Publishing, ISBN: 978-3845409931.
 
 ## Refereed Journal Papers
+1. ``SafeGait: Safeguarding Gait-based Key Generation against Vision-based Side Channel Attack using Conditional Generative Adversarial Network'' Yuezhong Wu, Mahbub Hassan, _**Wen Hu**_, In The Proceedings of the ACM on Interactive, Mobile, Wearable and Ubiquitous Technologies (IMWUT), UBICOMP 2022, accepted. (12 pages) CORE: A*.
 1. ``[Recognizing hand gestures using solar cells](https://ieeexplore.ieee.org/document/9705168),'' Dong Ma, Guohao Lan, Changshuo Hu, Mahbub Hassan, _**Wen Hu**_, Mushfika Upama, Ashraf Uddin, and Moustafa Youssef, IEEE Transactions on Mobile Computing, 2022, Impact factor: 5.6
 1.  ``[A differential privacy-based classification system for edge computing in IoT](https://www.sciencedirect.com/science/article/abs/pii/S0140366421004187),'' Wanli Xue, Yiran Shen, Chengwen Luo, Weitao Xu, _**Wen Hu**_, Aruna Seneviratne,  Computer Communications, 2021, Impact factor: 3.2.
 1. ``[RFaceID: Towards RFID-based Facial Recognition](https://dl.acm.org/doi/10.1145/3494985)'' Chengwen Luo, Zhongru Yang, Xingyu Feng, Jin Zhang, Hong Jia, Jianqiang Li, Jiawei Wu and Wen Hu. In The Proceedings of the ACM on Interactive, Mobile, Wearable and Ubiquitous Technologies (IMWUT), UBICOMP 2022, accepted. (12 pages) CORE: A*.
