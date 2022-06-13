@@ -14,7 +14,7 @@
 1. Editorial Board:  ACM Transactions on Sensor Networks (TOSN). 2016 - 
 1. IoT Technical Board: Australian Computer Society (ACS) 2017 
 1. ACM SenSys Test of Time Award committee. 2016
-1. Served on  the program and/or organising committee on the leading venues in sensor networks and mobile computing such as CPS-IoT Week 2020 (_**General Chair**_), IPSN 09/13 - 16/18-19/22, SenSys 07/13 - 19/21-22, MobiSys 14/21-22, MobiCom 18, ICDCS 15/17/18/21, EWSN 16-17, 19,  IoTDI 17/18.
+1. Served on  the program and/or organising committee on the leading venues in sensor networks and mobile computing such as CPS-IoT Week 2020 (_**General Chair**_), IPSN 09/13 - 16/18-19/22/23 (PC _**co-chair**_), SenSys 07/13 - 19/21-22, MobiSys 14/21-22, MobiCom 18, ICDCS 15/17/18/21, EWSN 16-17, 19,  IoTDI 17/18.
 
 ## Select Competitive Research Grants:
 * ARC (Australia Research Council) Discovery Project grant 2022 on ``mmWave hand gesture sensor networks'', Lead Chief Investigator, ~$405,000 (ARC)  over three years.
