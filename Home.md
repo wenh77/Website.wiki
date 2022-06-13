@@ -9,6 +9,7 @@ I am working at the [SENS group](https://github.com/wenh77/sens/wiki), [CSE](htt
 
 ***
 ### NEWS:
+1. `13/06/2022` Technical Program Committee Co-Chair of the  [21st ACM/IEEE IPSN 23](https://ipsn.acm.org).
 1. `09/06/2022` Paper accepted by ACM Ubicomp 2022. ``SafeGait: Safeguarding Gait-based Key Generation against Vision-based Side Channel Attack using Conditional Generative Adversarial Network'' Yuezhong Wu, Mahbub Hassan, _**Wen Hu**_, In The Proceedings of the ACM on Interactive, Mobile, Wearable and Ubiquitous Technologies (IMWUT), UBICOMP 2022, accepted. (12 pages) CORE: A*.
 1. `15/03/2022` Postdoc and PhD student [positions](https://www.linkedin.com/posts/wen-hu-47459653_research-associate-in-mmwave-radar-activity-6909326085549674496-cJWz?utm_source=linkedin_share&utm_medium=member_desktop_web) in mmWave radar-based gesture recognition our group.
 1.  `14/03/2022` A new equipment grant proposal on [Jetson Nano Developer Kit](https://developer.nvidia.com/embedded/jetson-nano-developer-kit) has been approved by [NVIDIA](https://www.nvidia.com/), which will support our activities in edge AI (Artificial Intelligence of Things).
