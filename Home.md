@@ -9,6 +9,7 @@ I am working at the [SENS group](https://github.com/wenh77/sens/wiki), [CSE](htt
 
 ***
 ### NEWS:
+1. `12/09/2022` Congrats to Dr. Jun Liu for being awarded a Dean’s Award for Outstanding PhD Theses.
 1. `24/07/2022` Technical Program Committee Track Co-Chair (Systems and Infrastructure for Web, Mobile Web, and Web of Things.) of the  [32nd ACM Web conference (WWW 23)](https://www2023.thewebconf.org/).
 1. `13/06/2022` Technical Program Committee Co-Chair of the  [21st ACM/IEEE IPSN 23](https://ipsn.acm.org).
 1. `09/06/2022` Paper accepted by ACM Ubicomp 2022. ``SafeGait: Safeguarding Gait-based Key Generation against Vision-based Side Channel Attack using Generative Adversarial Network'' Yuezhong Wu, Mahbub Hassan, _**Wen Hu**_, In The Proceedings of the ACM on Interactive, Mobile, Wearable and Ubiquitous Technologies (IMWUT), UBICOMP 2022, accepted. (12 pages) CORE: A*.
