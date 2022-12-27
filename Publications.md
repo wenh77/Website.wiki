@@ -5,7 +5,7 @@
 
 ## Select Recent (last 5 years) Publications
 
-1.  ``SafeGait: Safeguarding Gait-based Key Generation against Vision-based Side Channel Attack using Generative Adversarial Network'' Yuezhong Wu, Mahbub Hassan, _**Wen Hu**_, In The Proceedings of the ACM on Interactive, Mobile, Wearable and Ubiquitous Technologies (IMWUT), UBICOMP 2022, accepted. (12 pages) CORE: A*.
+1.  ``[SafeGait: Safeguarding Gait-based Key Generation against Vision-based Side Channel Attack using Generative Adversarial Network](https://dl.acm.org/doi/abs/10.1145/3534607)'' Yuezhong Wu, Mahbub Hassan, _**Wen Hu**_, In The Proceedings of the ACM on Interactive, Mobile, Wearable and Ubiquitous Technologies (IMWUT), UBICOMP 2022,  (12 pages) CORE: A*.
 1. ``[RFaceID: Towards RFID-based Facial Recognition](https://dl.acm.org/doi/10.1145/3494985)'' Chengwen Luo, Zhongru Yang, Xingyu Feng, Jin Zhang, Hong Jia, Jianqiang Li, Jiawei Wu and Wen Hu. In The Proceedings of the ACM on Interactive, Mobile, Wearable and Ubiquitous Technologies (IMWUT), UBICOMP 2022. (12 pages) CORE: A*.
 1. ''[Seirios: Leveraging Multiple Channels for LoRaWAN Indoor and Outdoor Localization](https://arxiv.org/abs/2108.06884)'', J. Liu, J. Gao, S. Jha, and W. Hu, In the 27th ACM/SIGMOBILE Annual International Conference on Mobile Computing and Networking (MobiCOM) 2021, New Orleans, United States. (12 pages) CORE: A*. 
 1. "[SwingNet: A Ubiquitous Fine-Grained Swing Tracking Framework via Neural Architecture Search (NAS) and Adversarial Learning](https://dl.acm.org/doi/abs/10.1145/3478082)", Hong Jia and Wen Hu. Proceedings of the ACM on Interactive, Mobile, Wearable and Ubiquitous Technologies (IMWUT), UBICOMP 2021. (12 pages) CORE: A*.
@@ -24,9 +24,7 @@
 1. "GaitLock: Protect Virtual and Augmented Reality Headsets Using Gait". Yiran Shen, Hongkai Wen, Chengwen Luo, Weitao Xu, Tao Zhang, Wen Hu and Daniela Rus, , IEEE Transactions on Dependable and Secure Computing (TDSC), Vol.: 16 , Issue: 3 , pp.: 484 - 497. May 1 2019. , IF:4.4 
 1. "Continuous Authentication Using Eye Movement Response of Implicit Visual Stimuli", Yongtuo Zhang, Wen Hu, Weitao Xu, Chun Tung Chou, Jiankun Hu ACM International Joint Conference on Pervasive and Ubiquitous Computing (UbiComp 2018)  Singapore (12 pages), (ACM Journal of IMWUT),  CORE: A*.
 1. "HiddenCode: Hidden Acoustic Signal Capture with Vibration Energy Harvesting", Guohao Lan, Dong Ma, Mahbub Hassan, and Wen Hu.. IEEE International Conference on Pervasive Computing and Communications (PerCOM), Athens, Greece,  2018.  (10  pages)  CORE: A*.
-1.  “Kryptein: A Compressive-Sensing-Based Encryption Scheme for the Internet of Things”, ACM/IEEE conference on Information Processing in Sensor Networks (IPSN). Wanli Xue, Chengwen Guo, Guohao Lan, Rajib Rana, Wen Hu and Aruna Seneviratne. Pittsburgh, USA 2017. (12 pages) CORE: A*, AR: 18%.
-1. " VEH-COM:Demodulating Vibration Energy Harvesting for Short Range Communication", Guohao Lan, Weitao Xu,  Sara Hkalifa, Mahbub Hassan and Wen Hu. IEEE International Conference on Pervasive Computing and Communications (PerCOM), Hawaii, USA 2017.  (10  pages) 
-1. “KEH-Gait: Towards a Mobile Healthcare User Authentication System by Kinetic Energy Harvesting”, Weitao Xu, Guohao Lan, Qi Lin, Sara Hkalifa, Neil Bergmann, Mahbub Hassan and Wen Hu.  The Network and Distributed System Security Symposium (NDSS). San Diego, USA 2017.  (15  pages) Acceptance rate: 16%.
+
 
 ## Patents, IETF Internet Drafts and Books/Book Chapters 
 1. Patent: “Energy harvesting for sensor systems”, M. Hassan, W. Hu, S, Khalifa, A. Seneviratne. PCT/AU2017/050225.
@@ -41,7 +39,8 @@
 1. Book: “Resource Provisioning and Management in Hybrid Sensor Network”. Wen Hu. Book, LAP LAMBERT Academic Publishing, ISBN: 978-3845409931.
 
 ## Refereed Journal Papers
-1. ``SafeGait: Safeguarding Gait-based Key Generation against Vision-based Side Channel Attack using Conditional Generative Adversarial Network'' Yuezhong Wu, Mahbub Hassan, _**Wen Hu**_, In The Proceedings of the ACM on Interactive, Mobile, Wearable and Ubiquitous Technologies (IMWUT), UBICOMP 2022, accepted. (12 pages) CORE: A*.
+1. `[Pistis: Replay Attack and Liveness Detection for Gait-based User Authentication System on Wearable Devices Using Vibration](https://ieeexplore.ieee.org/document/9996544)''.  W. Song, H. Jia, M. Wang, Y. Wu, W. Xue, C. T.  Chou, J.  Hu, and _**Wen Hu**_. in IEEE Internet of Things Journal, doi: 10.1109/JIOT.2022.3231381. Impact factor: 10.2.
+1. ``[SafeGait: Safeguarding Gait-based Key Generation against Vision-based Side Channel Attack using Generative Adversarial Network](https://dl.acm.org/doi/abs/10.1145/3534607)'' Yuezhong Wu, Mahbub Hassan, _**Wen Hu**_, In The Proceedings of the ACM on Interactive, Mobile, Wearable and Ubiquitous Technologies (IMWUT), UBICOMP 2022,  (12 pages) CORE: A*.
 1. ``[Recognizing hand gestures using solar cells](https://ieeexplore.ieee.org/document/9705168),'' Dong Ma, Guohao Lan, Changshuo Hu, Mahbub Hassan, _**Wen Hu**_, Mushfika Upama, Ashraf Uddin, and Moustafa Youssef, IEEE Transactions on Mobile Computing, 2022, Impact factor: 5.6
 1.  ``[A differential privacy-based classification system for edge computing in IoT](https://www.sciencedirect.com/science/article/abs/pii/S0140366421004187),'' Wanli Xue, Yiran Shen, Chengwen Luo, Weitao Xu, _**Wen Hu**_, Aruna Seneviratne,  Computer Communications, 2021, Impact factor: 3.2.
 1. ``[RFaceID: Towards RFID-based Facial Recognition](https://dl.acm.org/doi/10.1145/3494985)'' Chengwen Luo, Zhongru Yang, Xingyu Feng, Jin Zhang, Hong Jia, Jianqiang Li, Jiawei Wu and Wen Hu. In The Proceedings of the ACM on Interactive, Mobile, Wearable and Ubiquitous Technologies (IMWUT), UBICOMP 2022, accepted. (12 pages) CORE: A*.
@@ -108,6 +107,7 @@
 1. "A Communication Paradigm for Hybrid Sensor/Actuator Networks", Wen Hu, Nirupama Bulusu, Sanjay Jha, International Journal of Wireless Information Networks, Volume 12, Issue 1, Jan 2005, Pages 47 - 59. Publisher: Springer Science+Business Media, Formerly Kluwer Academic Publishers. Invited paper.
 
 ## Refereed Full-length Conference/Workshop Papers
+1. ``[Soil moisture sensing with mmWave radar](https://dl.acm.org/doi/abs/10.1145/3555077.3556472)''. Wenyao Chen, Yimeng Feng, Mark Cardamis, Cheng Jiang, Wei Song, Oula Ghannoum, and Wen Hu. 2022. In Proceedings of the 6th ACM Workshop on Millimeter-Wave and Terahertz Networks and Sensing Systems (mmNets '22, MobiCom Workshop).
 1. ''Seirios: Leveraging Multiple Channels for LoRaWAN Indoor and Outdoor Localization'', J. Liu, J. Gao, S. Jha, and  W. Hu, In the 27th ACM/SIGMOBILE Annual International Conference on Mobile Computing and Networking (MobiCOM) 2021, New Orleans, United States. (12 pages) CORE: A*. 
 1. ``A Novel Model-Based Security Scheme for LoRa Key Generation,'' J. Gao, W. Xu, S. Kanhere, S. Jha, W. Gong, J. Kim, W. Huang and W. Hu,  ACM/IEEE conference on Information Processing in Sensor Networks (IPSN), Nashville, USA, 2021. CORE: A*, AR: 25%.   (12 pages) To appear. 
 1. "Condor: Mobile Swing Tracking via Sensor Fusion using Conditional Generative Adversarial Network", H. Jia, J. Liu, Y. Wu, T. Bednarz, L. Yao and W. Hu,  In Proceedings of the 2021 International Conference on Embedded Wireless Systems and Networks (EWSN '21). 31–42. CORE: A.  
