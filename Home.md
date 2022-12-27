@@ -13,6 +13,7 @@ I am working at the [SENS group](https://github.com/wenh77/sens/wiki), [CSE](htt
 1. `27/12/2022` Paper accepted by IEEE Internet of Things Journal. ``[Pistis: Replay Attack and Liveness Detection for Gait-based User Authentication System on Wearable Devices Using Vibration](https://ieeexplore.ieee.org/document/9996544)''.  W. Song, H. Jia, M. Wang, Y. Wu, W. Xue, C. T.  Chou, J.  Hu, and _**Wen Hu**_. in IEEE Internet of Things Journal, doi: 10.1109/JIOT.2022.3231381. Impact factor: 10.2.
 1. `27/11/2022` Technical Program Committee member of the  [21st ACM MobiSys](https://www.sigmobile.org/mobisys/2023/).
 1. `15/10/2022` new PhD student Cheng Jiang Started.
+1. `30/09/2022` Paper accepted by mmNets 22 (a Mobicom workshop). ``[Soil moisture sensing with mmWave radar](https://dl.acm.org/doi/abs/10.1145/3555077.3556472)''. Wenyao Chen, Yimeng Feng, Mark Cardamis, Cheng Jiang, Wei Song, Oula Ghannoum, and _**Wen Hu**_. In Proceedings of the 6th ACM Workshop on Millimeter-Wave and Terahertz Networks and Sensing Systems (mmNets '22).
 1. `12/09/2022` Congrats to Dr. Jun Liu for being awarded a Dean’s Award for Outstanding PhD Theses.
 1. `24/07/2022` Technical Program Committee Track Co-Chair (Systems and Infrastructure for Web, Mobile Web, and Web of Things.) of the  [32nd ACM Web conference (WWW 23)](https://www2023.thewebconf.org/).
 1. `13/06/2022` Technical Program Committee Co-Chair of the  [21st ACM/IEEE IPSN 23](https://ipsn.acm.org).
