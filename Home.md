@@ -11,6 +11,7 @@ I am working at the [SENS group](https://github.com/wenh77/sens/wiki), [CSE](htt
 ### NEWS:
 1. `28/12/2022` Technical Program Committee member of the  [37th ACM SigCOMM](http://conferences.sigcomm.org/sigcomm/2023/).
 1. `27/12/2022` Paper accepted by IEEE Internet of Things Journal. ``[Pistis: Replay Attack and Liveness Detection for Gait-based User Authentication System on Wearable Devices Using Vibration](https://ieeexplore.ieee.org/document/9996544)''.  W. Song, H. Jia, M. Wang, Y. Wu, W. Xue, C. T.  Chou, J.  Hu, and _**Wen Hu**_. in IEEE Internet of Things Journal, doi: 10.1109/JIOT.2022.3231381. Impact factor: 10.2.
+1. `27/12/2022` (Invited) Paper published by IEEE MASS 2022. "[A Novel Emergency Light Based Smart Building Solution: Design, Implementation and Use Cases](https://ieeexplore.ieee.org/document/9973532)", Weitao Xu, Jun Young Kim, Walter Huang, _**Wen Hu**_, Salil Kanhere, Sanjay Jha, and Prasant Misra. The 19th IEEE International Conference on Mobile Ad-Hoc and Smart Systems (MASS 2022).
 1. `27/11/2022` Technical Program Committee member of the  [21st ACM MobiSys](https://www.sigmobile.org/mobisys/2023/).
 1. `15/10/2022` new PhD student Cheng Jiang Started.
 1. `30/09/2022` Paper accepted by mmNets 22 (a Mobicom workshop). ``[Soil moisture sensing with mmWave radar](https://dl.acm.org/doi/abs/10.1145/3555077.3556472)''. Wenyao Chen, Yimeng Feng, Mark Cardamis, Cheng Jiang, Wei Song, Oula Ghannoum, and _**Wen Hu**_. In Proceedings of the 6th ACM Workshop on Millimeter-Wave and Terahertz Networks and Sensing Systems (mmNets '22).
