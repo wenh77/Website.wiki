@@ -9,7 +9,9 @@ I am working at the [SENS group](https://github.com/wenh77/sens/wiki), [CSE](htt
 
 ***
 ### NEWS:
-1. `22/02/2023`  Paper accepted by ACM TOSN. ``[Subject-Adaptive Loose-Fitting Smart Garment Platform for Human Activity Recognition](https://dl.acm.org/doi/10.1145/3584986)'' Qi Lin, Shuhua Peng, Yuezhong Wu, Jun Liu, Hong Jia, _**Wen Hu**_, Mahbub Hassan, Aruna Seneviratne, and Chun H Wang ,  ACM Trans. Sen. Netw. (TOSN) 2023, accepted. Impact factor: 3.4.
+1. `15/06/2023` Paper accepted by ACM Ubicomp 2023.  ``[TouchKey: Touch to Generate Symmetric Keys by Skin Electric Potentials Induced by Powerline Radiation](https://dl.acm.org/doi/abs/10.1145/3596264)''. Yuchen Miao, Chaojie Gu, Zhenyu Yan, Sze Yiu Chau, Rui Tan, Qi Lin, _**Wen Hu**_, Shibo He, and Jiming Chen. Proc. ACM Interact. Mob. Wearable Ubiquitous Technol. (IMWUT) Ubicomp 2023 21 pages. CORE: A*.
+1. `01/06/2023` Technical Program Committee member of the  [21st ACM SenSys](https://sensys.acm.org/2023/).
+1. `22/02/2023`  Paper accepted by ACM TOSN. ``[Subject-Adaptive Loose-Fitting Smart Garment Platform for Human Activity Recognition](https://dl.acm.org/doi/10.1145/3584986)'' Qi Lin, Shuhua Peng, Yuezhong Wu, Jun Liu, Hong Jia, _**Wen Hu**_, Mahbub Hassan, Aruna Seneviratne, and Chun H Wang,  ACM Trans. Sen. Netw. (TOSN) 2023, accepted. Impact factor: 3.4.
 1. `15/01/2023`  Paper accepted by ACM Ubicomp 2023. ``[Spectral-Loc: Indoor Localization using Light Spectral Information](https://dl.acm.org/doi/10.1145/3580878)'' Yanxiang Wang, Jiawei Hu, Hong Jia, Ashraf Uddin, Kusy, Brano, Moustafa Youssef, Mahbub Hassan, and _**Wen Hu**_, In The Proceedings of the ACM on Interactive, Mobile, Wearable and Ubiquitous Technologies (IMWUT), UBICOMP 2023, accepted. (12 pages) CORE: A*.
 1. `12/01/2023` Postdoc and multiple PhD student [positions](https://www.linkedin.com/posts/wen-hu-47459653_iot-postdoc-phdposition-activity-7019182877196115968--Xls/?utm_source=share&utm_medium=member_desktop) in IoT system and mmWave sensing our group.
 1. `28/12/2022` Technical Program Committee member of the  [37th ACM SigCOMM](http://conferences.sigcomm.org/sigcomm/2023/).
