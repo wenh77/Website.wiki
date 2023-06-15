@@ -5,6 +5,7 @@
 
 ## Select Recent (last 5 years) Publications
 
+1. ``[TouchKey: Touch to Generate Symmetric Keys by Skin Electric Potentials Induced by Powerline Radiation](https://dl.acm.org/doi/abs/10.1145/3596264)''. Yuchen Miao, Chaojie Gu, Zhenyu Yan, Sze Yiu Chau, Rui Tan, Qi Lin, _**Wen Hu**_, Shibo He, and Jiming Chen. Proc. ACM Interact. Mob. Wearable Ubiquitous Technol. (Ubicomp 2023) 21 pages. CORE: A*.
 1. ``[Spectral-Loc: Indoor Localization using Light Spectral Information](https://dl.acm.org/doi/10.1145/3580878)'' Yanxiang Wang, Jiawei Hu, Hong Jia, Ashraf Uddin, Kusy, Brano, Moustafa Youssef, Mahbub Hassan, and _**Wen Hu**_, In The Proc. ACM Interact. Mob. Wearable Ubiquitous Technol. (Ubicomp 2023), Vol. 7, Issue 1, Article 37 (March 2023), 26 pages. CORE: A*.
 1.  ``[SafeGait: Safeguarding Gait-based Key Generation against Vision-based Side Channel Attack using Generative Adversarial Network](https://dl.acm.org/doi/abs/10.1145/3534607)'' Yuezhong Wu, Mahbub Hassan, _**Wen Hu**_, In The Proceedings of the ACM on Interactive, Mobile, Wearable and Ubiquitous Technologies (IMWUT), UBICOMP 2022,  (12 pages) CORE: A*.
 1. ``[RFaceID: Towards RFID-based Facial Recognition](https://dl.acm.org/doi/10.1145/3494985)'' Chengwen Luo, Zhongru Yang, Xingyu Feng, Jin Zhang, Hong Jia, Jianqiang Li, Jiawei Wu and Wen Hu. In The Proceedings of the ACM on Interactive, Mobile, Wearable and Ubiquitous Technologies (IMWUT), UBICOMP 2022. (12 pages) CORE: A*.
@@ -40,6 +41,7 @@
 1. Book: “Resource Provisioning and Management in Hybrid Sensor Network”. Wen Hu. Book, LAP LAMBERT Academic Publishing, ISBN: 978-3845409931.
 
 ## Refereed Journal Papers
+1. ``[TouchKey: Touch to Generate Symmetric Keys by Skin Electric Potentials Induced by Powerline Radiation](https://dl.acm.org/doi/abs/10.1145/3596264)''. Yuchen Miao, Chaojie Gu, Zhenyu Yan, Sze Yiu Chau, Rui Tan, Qi Lin, _**Wen Hu**_, Shibo He, and Jiming Chen. Proc. ACM Interact. Mob. Wearable Ubiquitous Technol. (Ubicomp 2023) 21 pages. CORE: A*.
 1. `[Subject-Adaptive Loose-Fitting Smart Garment Platform for Human Activity Recognition](https://dl.acm.org/doi/10.1145/3584986)'' Qi Lin, Shuhua Peng, Yuezhong Wu, Jun Liu, Hong Jia, _**Wen Hu**_, Mahbub Hassan, Aruna Seneviratne, and Chun H Wang ,  in ACM Trans. Sen. Netw. (TOSN) 2023 accepted. Impact factor: 3.4.
 1. ``[Spectral-Loc: Indoor Localization using Light Spectral Information](https://dl.acm.org/doi/10.1145/3580878)'' Yanxiang Wang, Jiawei Hu, Hong Jia, Ashraf Uddin, Kusy, Brano, Moustafa Youssef, Mahbub Hassan, and _**Wen Hu**_, In The Proc. ACM Interact. Mob. Wearable Ubiquitous Technol. (Ubicomp 2023), Vol. 7, Issue 1, Article 37 (March 2023), 26 pages. CORE: A*.
 1. `[Pistis: Replay Attack and Liveness Detection for Gait-based User Authentication System on Wearable Devices Using Vibration](https://ieeexplore.ieee.org/document/9996544)''.  W. Song, H. Jia, M. Wang, Y. Wu, W. Xue, C. T.  Chou, J.  Hu, and _**Wen Hu**_. in IEEE Internet of Things Journal, doi: 10.1109/JIOT.2022.3231381. Impact factor: 10.2.
