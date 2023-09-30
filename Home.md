@@ -9,6 +9,12 @@ I am working at the [SENS group](https://github.com/wenh77/sens/wiki), [CSE](htt
 
 ***
 ### NEWS:
+1. `01/10/2023` Paper accepted by ACM Ubicomp 2023.  ``[Iris: Passive Visible Light Positioning Using Light Spectral Information](https://dl.acm.org/doi/abs/10.1145/3596264)''. Jiawei Hu, Yanxiang Wang, Hong Jia, _**Wen Hu**_, Mahbub Hassan, Brano Kusy, Ashraf Uddin, Moustafa Youssef. Proc. ACM Interact. Mob. Wearable Ubiquitous Technol. (IMWUT) Ubicomp 2023 28 pages. CORE: A*.
+1. `01/10/2023` Paper accepted by ACM Ubicomp 2023.  ``[MicroCam: Leveraging Smartphone Microscope Camera for Context-Aware Contact Surface Sensing](https://dl.acm.org/doi/abs/10.1145/3596264)''. Yongquan Hu, Hui-Shyong Yeo, Mingyue Yuan, Haoran Fan, Don Samitha Elvitigala, _**Wen Hu**_, Aaron Quigley.  Proc. ACM Interact. Mob. Wearable Ubiquitous Technol. (IMWUT) Ubicomp 2023 21 pages. CORE: A*.
+1. `25/09/2023` Technical Program Committee member of the  [22nd ACM/IEEE IPSN 24](https://ipsn.acm.org).
+1. `25/09/2023` Technical Program Committee member of the  [22nd ACM MobiSys](https://www.sigmobile.org/mobisys/2024/).
+1. `15/09/2023` new PhD student Yihe Yan Started.
+1. `07/15/2023` new Master by Research student Rui Li Started.
 1. `15/06/2023` Paper accepted by ACM Ubicomp 2023.  ``[TouchKey: Touch to Generate Symmetric Keys by Skin Electric Potentials Induced by Powerline Radiation](https://dl.acm.org/doi/abs/10.1145/3596264)''. Yuchen Miao, Chaojie Gu, Zhenyu Yan, Sze Yiu Chau, Rui Tan, Qi Lin, _**Wen Hu**_, Shibo He, and Jiming Chen. Proc. ACM Interact. Mob. Wearable Ubiquitous Technol. (IMWUT) Ubicomp 2023 21 pages. CORE: A*.
 1. `01/06/2023` Technical Program Committee member of the  [21st ACM SenSys](https://sensys.acm.org/2023/).
 1. `22/02/2023`  Paper accepted by ACM TOSN. ``[Subject-Adaptive Loose-Fitting Smart Garment Platform for Human Activity Recognition](https://dl.acm.org/doi/10.1145/3584986)'' Qi Lin, Shuhua Peng, Yuezhong Wu, Jun Liu, Hong Jia, _**Wen Hu**_, Mahbub Hassan, Aruna Seneviratne, and Chun H Wang,  ACM Trans. Sen. Netw. (TOSN) 2023, accepted. Impact factor: 3.4.
