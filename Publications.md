@@ -23,10 +23,7 @@
 1. "The Design, Implementation, and Deployment of a Smart Lighting System for Smart Buildings". Weitao Xu, Jin Zhang, Jun Young Kim, Salil Kanhere, Sanjay Jha, Wen Hu,in IEEE Internet of Things Journal, vol. 6, no. 4, pp. 7266-7281, Aug. 2019. impact factor: 5.86.
 1. "H2B: Heartbeat-based Secret Key Generation Using Piezo Vibration Sensors ", Qi Lin, Weitao Xu, Jun Liu, Abdelwahed Khamis, Wen Hu,  Mahbub Hassan and  Aruna Seneviratne. ACM/IEEE conference on Information Processing in Sensor Networks (IPSN), Montreal, Canada, 2019. CORE: A*, AR: 23%.
 1. "SolarGest: Ubiquitous and Energy-free Gesture Recognition using Solar Cells". Dong Ma, Guohao Lan, Mahbub Hassan, Wen Hu, Mushfika Baishakhi  Upama, Ashraf Uddin, Moustafa Youssef.  In the 25th ACM/SIGMOBILE Annual International Conference on Mobile Computing and Networking, MobiCom 2019. (12 page) CORE: A*.  
-1. "ViType: A Cost Efficient On-body Typing System through Vibration",  Wenqiang Chen, Maoning Guan, Yandao Huang, Lu Wang, Rukhsana Ruby, Wen Hu, and Kaishun Wu, IEEE International Conference on Sensing, Communication and Networking (SECON 2018),  Hong Kong. (10 pages). Best Paper award (1 out of 211, 0.5%).
-1. "GaitLock: Protect Virtual and Augmented Reality Headsets Using Gait". Yiran Shen, Hongkai Wen, Chengwen Luo, Weitao Xu, Tao Zhang, Wen Hu and Daniela Rus, , IEEE Transactions on Dependable and Secure Computing (TDSC), Vol.: 16 , Issue: 3 , pp.: 484 - 497. May 1 2019. , IF:4.4 
-1. "Continuous Authentication Using Eye Movement Response of Implicit Visual Stimuli", Yongtuo Zhang, Wen Hu, Weitao Xu, Chun Tung Chou, Jiankun Hu ACM International Joint Conference on Pervasive and Ubiquitous Computing (UbiComp 2018)  Singapore (12 pages), (ACM Journal of IMWUT),  CORE: A*.
-1. "HiddenCode: Hidden Acoustic Signal Capture with Vibration Energy Harvesting", Guohao Lan, Dong Ma, Mahbub Hassan, and Wen Hu.. IEEE International Conference on Pervasive Computing and Communications (PerCOM), Athens, Greece,  2018.  (10  pages)  CORE: A*.
+
 
 
 ## Patents, IETF Internet Drafts and Books/Book Chapters 
@@ -42,6 +39,7 @@
 1. Book: “Resource Provisioning and Management in Hybrid Sensor Network”. Wen Hu. Book, LAP LAMBERT Academic Publishing, ISBN: 978-3845409931.
 
 ## Refereed Journal Papers
+1.  ``[WiFi2Radar: Orientation Independent Single Receiver WiFi Sensing via WiFi to Radar Translation](https://ieeexplore.ieee.org/document/10380216)''.  I. Nirmal, A. Khamis, M. Hassan, _**Wen Hu**_, R. Li and A. Kalyanaraman. in IEEE Internet of Things Journal, doi: 10.1109/JIOT.2023.3349378. Impact factor: 10.6.
 1. ``[Iris: Passive Visible Light Positioning Using Light Spectral Information](https://dl.acm.org/doi/abs/10.1145/3596264)''. Jiawei Hu, Yanxiang Wang, Hong Jia, _**Wen Hu**_, Mahbub Hassan, Brano Kusy, Ashraf Uddin, Moustafa Youssef. Proc. ACM Interact. Mob. Wearable Ubiquitous Technol. (IMWUT) Ubicomp 2023 28 pages. CORE: A*.
 1.  ``[MicroCam: Leveraging Smartphone Microscope Camera for Context-Aware Contact Surface Sensing](https://dl.acm.org/doi/abs/10.1145/3596264)''. Yongquan Hu, Hui-Shyong Yeo, Mingyue Yuan, Haoran Fan, Don Samitha Elvitigala, _**Wen Hu**_, Aaron Quigley.  Proc. ACM Interact. Mob. Wearable Ubiquitous Technol. (IMWUT) Ubicomp 2023 21 pages. CORE: A*.
 1. ``[TouchKey: Touch to Generate Symmetric Keys by Skin Electric Potentials Induced by Powerline Radiation](https://dl.acm.org/doi/abs/10.1145/3596264)''. Yuchen Miao, Chaojie Gu, Zhenyu Yan, Sze Yiu Chau, Rui Tan, Qi Lin, _**Wen Hu**_, Shibo He, and Jiming Chen. Proc. ACM Interact. Mob. Wearable Ubiquitous Technol. (Ubicomp 2023) 21 pages. CORE: A*.
