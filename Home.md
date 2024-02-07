@@ -9,13 +9,17 @@ I am working at the [SENS group](https://github.com/wenh77/sens/wiki), [CSE](htt
 
 ***
 ### NEWS:
+
+1. `01/02/2024` Started as the Editor in Chief of [ACM Transactions on Sensor Networks (TOSN)](https://dl.acm.org/journal/tosn). 
+
 1. `26/01/2024` Paper accepted by ACM Web Conference (WWW '24).  ``[MatchNAS: Optimizing Edge AI in Sparse-Label Data Contexts via Automating Deep Neural Network Porting for Mobile Deployment](https://www2024.thewebconf.org/)''. Hongtao Huang, Xiaojun Chang, _**Wen Hu**_,  and Lina Yao.  CORE: A*.  Acceptance rate: 20%.
 
 1. `23/01/2024` Papers accepted by ACM/IEEE IPSN 24 (conditionally), IEEE Internet of Things Journal, Computers and Electronics in Agriculture (Elsevier).
 
 
 > *   ``[_LiDARSpectra_: Indoor Spectral Mapping with Low-cost LiDARs](https://ipsn.acm.org/2024)''.  J. Hu, Y. Wang, H. Jia, C. Jiang, M. Hassan, B. Kusy, _**Wen Hu**_. in ACM/IEEE IPSN 24, conditionally accepted. CORE: A*. Acceptance rate: 21%.
-> *   ``[VibMilk: Non-intrusive Milk Spoilage Detection via Smartphone Vibration](https://ieee-iotj.org)''.  Y. Wu, W. Song, Y. Wang, D. Ma, W. Xu, M. Hassan, and _**Wen Hu**_.  in IEEE Internet of Things Journal, Impact factor: 10.6.
+> *   ``[VibMilk: Non-intrusive Milk Spoilage Detection via Smartphone Vibration](https://ieeexplore.ieee.org/document/10422771
+)''.  Y. Wu, W. Song, Y. Wang, D. Ma, W. Xu, M. Hassan, and _**Wen Hu**_.  in IEEE Internet of Things Journal, Impact factor: 10.6.
 > *   ``[Machine Vision based Plant Height Estimation for Protected Crop Facilities](https://www.sciencedirect.com/science/article/pii/S0168169924000607)''.  N. Jayasuriyaa, Y. Guo, _**Wen Hu**_, and Oula Ghannouma . in Computers and Electronics in Agriculture (Elsevier). Impact factor: 8.3.
 
 3. `05/01/2024` Paper accepted by IEEE Internet of Things Journal. ``[WiFi2Radar: Orientation Independent Single Receiver WiFi Sensing via WiFi to Radar Translation](https://ieeexplore.ieee.org/document/10380216)''.  I. Nirmal, A. Khamis, M. Hassan, _**Wen Hu**_, R. Li and A. Kalyanaraman. in IEEE Internet of Things Journal, doi: 10.1109/JIOT.2023.3349378. Impact factor: 10.6.
