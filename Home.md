@@ -14,7 +14,7 @@ I am working at the [SENS group](https://github.com/wenh77/sens/wiki), [CSE](htt
 
 1. `01/06/2024` Technical Program Committee member of the  [22nd ACM SenSys](https://sensys.acm.org/2024/).
 
-1. `18/05/2024` Best paper runner up award [_LiDARSpectra_: Indoor Spectral Mapping with Low-cost LiDARs](https://ipsn.acm.org/2024)''.  J. Hu, Y. Wang, H. Jia, C. Jiang, M. Hassan, B. Kusy, _**Wen Hu**_. in ACM/IEEE IPSN 24,
+1. `18/05/2024` Best paper runner up award [_LiDARSpectra_: Indoor Spectral Mapping with Low-cost LiDARs](https://ipsn.acm.org/2024/awards.html)''.  J. Hu, Y. Wang, H. Jia, C. Jiang, M. Hassan, B. Kusy, _**Wen Hu**_. in ACM/IEEE IPSN 24,
 
 1. `15/05/2024` new PhD student Kirtan Pradipkumar Bhatt Started.
 1. `01/02/2024` Started as the Editor in Chief of [ACM Transactions on Sensor Networks (TOSN)](https://dl.acm.org/journal/tosn). 
