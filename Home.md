@@ -10,10 +10,15 @@ I am working at the [SENS group](https://github.com/wenh77/sens/wiki), [CSE](htt
 ***
 ### NEWS:
 
+
+
+1. `01/06/2024` Technical Program Committee member of the  [22nd ACM SenSys](https://sensys.acm.org/2024/).
+
+1. `18/05/2024` Best paper runner up award [_LiDARSpectra_: Indoor Spectral Mapping with Low-cost LiDARs](https://ipsn.acm.org/2024)''.  J. Hu, Y. Wang, H. Jia, C. Jiang, M. Hassan, B. Kusy, _**Wen Hu**_. in ACM/IEEE IPSN 24,
+
+1. `15/05/2024` new PhD student Kirtan Pradipkumar Bhatt Started.
 1. `01/02/2024` Started as the Editor in Chief of [ACM Transactions on Sensor Networks (TOSN)](https://dl.acm.org/journal/tosn). 
-
 1. `26/01/2024` Paper accepted by ACM Web Conference (WWW '24).  ``[MatchNAS: Optimizing Edge AI in Sparse-Label Data Contexts via Automating Deep Neural Network Porting for Mobile Deployment](https://www2024.thewebconf.org/)''. Hongtao Huang, Xiaojun Chang, _**Wen Hu**_,  and Lina Yao.  CORE: A*.  Acceptance rate: 20%.
-
 1. `23/01/2024` Papers accepted by ACM/IEEE IPSN 24 (conditionally), IEEE Internet of Things Journal, Computers and Electronics in Agriculture (Elsevier).
 
 
