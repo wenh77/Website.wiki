@@ -4,6 +4,8 @@
 ## Here is the [citation report](http://www.cse.unsw.edu.au/~wenh/citation.txt) (obsolete) of my publications as [Google Scholar](http://scholar.google.com.au/citations?user=LKpTCwkAAAAJ&hl=en)(more recent).
 
 ## Select Recent (last 5 years) Publications
+1. ``[High-Speed Passive Visible Light Communication with Event
+  Cameras and Digital Micro-Mirrors](https://sensys.acm.org/2024)''. Y. Wang,   Y. Shen, K. Xu,  M. Hassan, G. Zhao, C. Xu,  and  _**Wen Hu**_. in ACM Conference on Embedded Networked Sensor Systems (SenSys 24). conditionally accepted. Hangzhou, China 2024. CORE: A*. Acceptance rate: 19%. (12 pages)
 1.  ``[MatchNAS: Optimizing Edge AI in Sparse-Label Data Contexts via Automating Deep Neural Network Porting for Mobile Deployment](https://www2024.thewebconf.org/)''. in ACM Web Conference (WWW '24). Hongtao Huang, Xiaojun Chang, _**Wen Hu**_,  and Lina Yao. Singapore 2024. CORE: A*.  Acceptance rate: 20%.
 1. ``[_LiDARSpectra_: Indoor Spectral Mapping with Low-cost LiDARs](https://ipsn.acm.org/2024)''.  J. Hu, Y. Wang, H. Jia, C. Jiang, M. Hassan, B. Kusy, _**Wen Hu**_. in ACM/IEEE conference on Information Processing in Sensor Networks (IPSN), Hong Kong 2024, conditionally accepted.  CORE: A*. AR: 21%. (12 pages)
 1. ``[Iris: Passive Visible Light Positioning Using Light Spectral Information](https://dl.acm.org/doi/abs/10.1145/3596264)''. Jiawei Hu, Yanxiang Wang, Hong Jia, _**Wen Hu**_, Mahbub Hassan, Brano Kusy, Ashraf Uddin, Moustafa Youssef. Proc. ACM Interact. Mob. Wearable Ubiquitous Technol. (IMWUT) Ubicomp 2023 28 pages. CORE: A*.
@@ -41,6 +43,8 @@
 1. Book: “Resource Provisioning and Management in Hybrid Sensor Network”. Wen Hu. Book, LAP LAMBERT Academic Publishing, ISBN: 978-3845409931.
 
 ## Refereed Journal Papers
+1. ``[Privacy-Preserving Probabilistic Data Encoding for IoT Data Analysis](https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=10206)''.  Zakia Zaman, W. Xue, P. Gauravaram, _**Wen Hu**_, J. Jiang, and S. Jha.  in IEEE Transactions on Information Forensics and Security (TIFS), Impact factor: 6.3.
+1. ``[Biometrics-Based Authenticated Key Exchange with Multi-Factor Fuzzy Extractor](https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=10206)''.  H. Tran, J. Hu, and _**Wen Hu**_.  in IEEE Transactions on Information Forensics and Security (TIFS), Impact factor: 6.3.
 1.  ``[VibMilk: Non-intrusive Milk Spoilage Detection via Smartphone Vibration](https://ieeexplore.ieee.org/document/10422771)''.  Y. Wu, W. Song, Y. Wang, D. Ma, W. Xu, M. Hassan, and _**Wen Hu**_.  in IEEE Internet of Things Journal, Impact factor: 10.6.
 1.   ``[Machine Vision based Plant Height Estimation for Protected Crop Facilities](https://www.sciencedirect.com/science/article/pii/S0168169924000607)''.  N. Jayasuriya, Y. Guo, _**Wen Hu**_, and Oula Ghannouma . in Computers and Electronics in Agriculture (Elsevier). Impact factor: 8.3.
 1.  ``[WiFi2Radar: Orientation Independent Single Receiver WiFi Sensing via WiFi to Radar Translation](https://ieeexplore.ieee.org/document/10380216)''.  I. Nirmal, A. Khamis, M. Hassan, _**Wen Hu**_, R. Li and A. Kalyanaraman. in IEEE Internet of Things Journal, doi: 10.1109/JIOT.2023.3349378. Impact factor: 10.6.
@@ -117,6 +121,8 @@
 1. "A Communication Paradigm for Hybrid Sensor/Actuator Networks", Wen Hu, Nirupama Bulusu, Sanjay Jha, International Journal of Wireless Information Networks, Volume 12, Issue 1, Jan 2005, Pages 47 - 59. Publisher: Springer Science+Business Media, Formerly Kluwer Academic Publishers. Invited paper.
 
 ## Refereed Full-length Conference/Workshop Papers
+1. ``[High-Speed Passive Visible Light Communication with Event
+  Cameras and Digital Micro-Mirrors](https://sensys.acm.org/2024)''. Y. Wang,   Y. Shen, K. Xu,  M. Hassan, G. Zhao, C. Xu,  and  _**Wen Hu**_. in ACM Conference on Embedded Networked Sensor Systems (SenSys 24). conditionally accepted. Hangzhou, China 2024. CORE: A*. Acceptance rate: 19%. (12 pages)
 1.  ``[MatchNAS: Optimizing Edge AI in Sparse-Label Data Contexts via Automating Deep Neural Network Porting for Mobile Deployment](https://www2024.thewebconf.org/)''. in ACM Web Conference (WWW '24). Hongtao Huang, Xiaojun Chang, _**Wen Hu**_,  and Lina Yao. Singapore 2024. CORE: A*.  Acceptance rate: 20%.
 1. ``[_LiDARSpectra_: Indoor Spectral Mapping with Low-cost LiDARs](https://ipsn.acm.org/2024)''.  J. Hu, Y. Wang, H. Jia, C. Jiang, M. Hassan, B. Kusy, _**Wen Hu**_. in ACM/IEEE conference on Information Processing in Sensor Networks (IPSN), Hong Kong 2024, conditionally accepted.  CORE: A*. AR: 21%. (12 pages)
 1. ``[A Novel Emergency Light Based Smart Building Solution: Design, Implementation and Use Cases](https://ieeexplore.ieee.org/document/9973532)'', Weitao Xu, Jun Young Kim, Walter Huang, _**Wen Hu**_, Salil Kanhere, Sanjay Jha, and Prasant Misra. The 19th IEEE International Conference on Mobile Ad-Hoc and Smart Systems (MASS 2022) pp. 577-585. (Invited paper)
