@@ -14,7 +14,7 @@ I am working at the [SENS group](https://github.com/wenh77/sens/wiki), [CSE](htt
 
 > *   ``[ High-Speed Passive Visible Light Communication with Event
   Cameras and Digital Micro-Mirrors](https://sensys.acm.org/2024)''. Y. Wang,   Y. Shen, K. Xu,  M. Hassan, G. Zhao, C. Xu,  and  _**Wen Hu**_. in ACM SenSys 24, conditionally accepted. CORE: A*. Acceptance rate: 19%.
-> *   ``[Privacy-Preserving Probabilistic Data Encoding for IoT Data Analysis](https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=10206)''.  Zakia Zaman, W. Xue, P. Gauravaram, _**Wen Hu**_, J. Jiang, and S. Jha.  in IEEE Transactions on Information Forensics and Security (TIFS), Impact factor: 6.3.
+> *   ``[Privacy-Preserving Probabilistic Data Encoding for IoT Data Analysis](https://ieeexplore.ieee.org/document/10693594)''.  Zakia Zaman, W. Xue, P. Gauravaram, _**Wen Hu**_, J. Jiang, and S. Jha.  in IEEE Transactions on Information Forensics and Security (TIFS), Impact factor: 6.3.
 > *   ``[Biometrics-Based Authenticated Key Exchange with Multi-Factor Fuzzy Extractor](https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=10206)''.  H. Tran, J. Hu, and _**Wen Hu**_.  in IEEE Transactions on Information Forensics and Security (TIFS), Impact factor: 6.3.
 
 
