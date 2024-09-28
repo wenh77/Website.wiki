@@ -44,7 +44,7 @@
 
 ## Refereed Journal Papers
 1. ``[Privacy-Preserving Probabilistic Data Encoding for IoT Data Analysis](https://ieeexplore.ieee.org/document/10693594)''.  Zakia Zaman, W. Xue, P. Gauravaram, _**Wen Hu**_, J. Jiang, and S. Jha.  in IEEE Transactions on Information Forensics and Security (TIFS), Impact factor: 6.3.
-1. ``[Biometrics-Based Authenticated Key Exchange with Multi-Factor Fuzzy Extractor](https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=10206)''.  H. Tran, J. Hu, and _**Wen Hu**_.  in IEEE Transactions on Information Forensics and Security (TIFS), Impact factor: 6.3.
+1. ``[Biometrics-Based Authenticated Key Exchange with Multi-Factor Fuzzy Extractor](https://ieeexplore.ieee.org/document/10695102)''.  H. Tran, J. Hu, and _**Wen Hu**_.  in IEEE Transactions on Information Forensics and Security (TIFS), Impact factor: 6.3.
 1.  ``[VibMilk: Non-intrusive Milk Spoilage Detection via Smartphone Vibration](https://ieeexplore.ieee.org/document/10422771)''.  Y. Wu, W. Song, Y. Wang, D. Ma, W. Xu, M. Hassan, and _**Wen Hu**_.  in IEEE Internet of Things Journal, Impact factor: 10.6.
 1.   ``[Machine Vision based Plant Height Estimation for Protected Crop Facilities](https://www.sciencedirect.com/science/article/pii/S0168169924000607)''.  N. Jayasuriya, Y. Guo, _**Wen Hu**_, and Oula Ghannouma . in Computers and Electronics in Agriculture (Elsevier). Impact factor: 8.3.
 1.  ``[WiFi2Radar: Orientation Independent Single Receiver WiFi Sensing via WiFi to Radar Translation](https://ieeexplore.ieee.org/document/10380216)''.  I. Nirmal, A. Khamis, M. Hassan, _**Wen Hu**_, R. Li and A. Kalyanaraman. in IEEE Internet of Things Journal, doi: 10.1109/JIOT.2023.3349378. Impact factor: 10.6.
