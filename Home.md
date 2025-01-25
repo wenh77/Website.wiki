@@ -10,7 +10,7 @@ I am working at the [SENS group](https://github.com/wenh77/sens/wiki), [CSE](htt
 ***
 ### NEWS:
 
-1. `25/01/2024` papers  (conditionally) accepted by ACM SenSys 25 and ACM CHI 2025.
+1. `25/01/2025` papers  (conditionally) accepted by ACM SenSys 25 and ACM CHI 2025.
 
 > *  ``[ LightLLM: A Versatile Large Language Model for Predictive Light Sensing](https://sensys.acm.org/2025)''. J. Hu, H. Jia, M. Hassan, L. Yao, B. Kusy, and  _**Wen Hu**_. in ACM SenSys 25,  conditionally accepted, CORE: A*. Acceptance rate: 19%.
 > *  ``[Improving mmWave based Hand Hygiene monitoring through Beam Steering and Combining Techniques](https://sensys.acm.org/2025)''. I. Bamunusinghe,_**Wen Hu**_, M. Hassan, A. Khamis and E. Aboutanios. in ACM SenSys 25,  conditionally accepted, CORE: A*. Acceptance rate: 19%.
