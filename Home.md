@@ -10,17 +10,21 @@ I am working at the [SENS group](https://github.com/wenh77/sens/wiki), [CSE](htt
 ***
 ### NEWS:
 
-1. `21/09/2024` Papers accepted by ACM SenSys 24 (conditionally) and IEEE Transactions on Information Forensics and Security.
+1. `25/01/2024` papers  (conditionally) accepted by ACM SenSys 25 and ACM CHI 2025.
+
+> *  ``[ LightLLM: A Versatile Large Language Model for Predictive Light Sensing](https://sensys.acm.org/2025)''. J. Hu, H. Jia, M. Hassan, L. Yao, B. Kusy, and  _**Wen Hu**_. in ACM SenSys 25,  conditionally accepted, CORE: A*. Acceptance rate: 19%.
+> *  ``[Improving mmWave based Hand Hygiene monitoring through Beam Steering and Combining Techniques](https://sensys.acm.org/2025)''. I. Bamunusinghe,_**Wen Hu**_, M. Hassan, A. Khamis and E. Aboutanios. in ACM SenSys 25,  conditionally accepted, CORE: A*. Acceptance rate: 19%.
+> *  ``[A Taxonomy of Vision-based Multimodal Interfaces for Context Awareness: Context, Data, System, Applications and Challenges](https://chi2025.acm.org)''. Y. Hu, J.Tang, X. Gong, Z. Zhou, S. Zhang, D. Elvitigala, F. Mueller, _**Wen Hu**_ and, A. Quigley,. in ACM CHI 25,  conditionally accepted, CORE: A*. Acceptance rate: 25%.
+
+
+2. `21/09/2024` Papers accepted by ACM SenSys 24 (conditionally) and IEEE Transactions on Information Forensics and Security.
 
 > *   ``[ High-Speed Passive Visible Light Communication with Event
-  Cameras and Digital Micro-Mirrors](https://sensys.acm.org/2024)''. Y. Wang,   Y. Shen, K. Xu,  M. Hassan, G. Zhao, C. Xu,  and  _**Wen Hu**_. in ACM SenSys 24, conditionally accepted. CORE: A*. Acceptance rate: 19%.
+  Cameras and Digital Micro-Mirrors](https://sensys.acm.org/2024)''. Y. Wang,   Y. Shen, K. Xu,  M. Hassan, G. Zhao, C. Xu,  and  _**Wen Hu**_. in ACM SenSys 24, CORE: A*. Acceptance rate: 19%.
 > *   ``[Privacy-Preserving Probabilistic Data Encoding for IoT Data Analysis](https://ieeexplore.ieee.org/document/10693594)''.  Zakia Zaman, W. Xue, P. Gauravaram, _**Wen Hu**_, J. Jiang, and S. Jha.  in IEEE Transactions on Information Forensics and Security (TIFS), Impact factor: 6.3.
 > *   ``[Biometrics-Based Authenticated Key Exchange with Multi-Factor Fuzzy Extractor](https://ieeexplore.ieee.org/document/10695102)''.  H. Tran, J. Hu, and _**Wen Hu**_.  in IEEE Transactions on Information Forensics and Security (TIFS), Impact factor: 6.3.
 
-
-
-
-2. `01/06/2024` Technical Program Committee member of the  [22nd ACM SenSys](https://sensys.acm.org/2024/).
+3. `01/06/2024` Technical Program Committee member of the  [22nd ACM SenSys](https://sensys.acm.org/2024/).
 
 1. `18/05/2024` Best paper runner up award [_LiDARSpectra_: Indoor Spectral Mapping with Low-cost LiDARs](https://ipsn.acm.org/2024/awards.html)''.  J. Hu, Y. Wang, H. Jia, C. Jiang, M. Hassan, B. Kusy, _**Wen Hu**_. in ACM/IEEE IPSN 24,
 
@@ -35,7 +39,7 @@ I am working at the [SENS group](https://github.com/wenh77/sens/wiki), [CSE](htt
 )''.  Y. Wu, W. Song, Y. Wang, D. Ma, W. Xu, M. Hassan, and _**Wen Hu**_.  in IEEE Internet of Things Journal, Impact factor: 10.6.
 > *   ``[Machine Vision based Plant Height Estimation for Protected Crop Facilities](https://www.sciencedirect.com/science/article/pii/S0168169924000607)''.  N. Jayasuriyaa, Y. Guo, _**Wen Hu**_, and Oula Ghannouma . in Computers and Electronics in Agriculture (Elsevier). Impact factor: 8.3.
 
-8. `05/01/2024` Paper accepted by IEEE Internet of Things Journal. ``[WiFi2Radar: Orientation Independent Single Receiver WiFi Sensing via WiFi to Radar Translation](https://ieeexplore.ieee.org/document/10380216)''.  I. Nirmal, A. Khamis, M. Hassan, _**Wen Hu**_, R. Li and A. Kalyanaraman. in IEEE Internet of Things Journal, doi: 10.1109/JIOT.2023.3349378. Impact factor: 10.6.
+9. `05/01/2024` Paper accepted by IEEE Internet of Things Journal. ``[WiFi2Radar: Orientation Independent Single Receiver WiFi Sensing via WiFi to Radar Translation](https://ieeexplore.ieee.org/document/10380216)''.  I. Nirmal, A. Khamis, M. Hassan, _**Wen Hu**_, R. Li and A. Kalyanaraman. in IEEE Internet of Things Journal, doi: 10.1109/JIOT.2023.3349378. Impact factor: 10.6.
 1. `01/10/2023` Paper accepted by ACM Ubicomp 2023.  ``[Iris: Passive Visible Light Positioning Using Light Spectral Information](https://dl.acm.org/doi/abs/10.1145/3596264)''. Jiawei Hu, Yanxiang Wang, Hong Jia, _**Wen Hu**_, Mahbub Hassan, Brano Kusy, Ashraf Uddin, Moustafa Youssef. Proc. ACM Interact. Mob. Wearable Ubiquitous Technol. (IMWUT) Ubicomp 2023 28 pages. CORE: A*.
 1. `01/10/2023` Paper accepted by ACM Ubicomp 2023.  ``[MicroCam: Leveraging Smartphone Microscope Camera for Context-Aware Contact Surface Sensing](https://dl.acm.org/doi/abs/10.1145/3596264)''. Yongquan Hu, Hui-Shyong Yeo, Mingyue Yuan, Haoran Fan, Don Samitha Elvitigala, _**Wen Hu**_, Aaron Quigley.  Proc. ACM Interact. Mob. Wearable Ubiquitous Technol. (IMWUT) Ubicomp 2023 21 pages. CORE: A*.
 1. `25/09/2023` Technical Program Committee member of the  [22nd ACM/IEEE IPSN 24](https://ipsn.acm.org).
