@@ -43,6 +43,7 @@
 1. Book: “Resource Provisioning and Management in Hybrid Sensor Network”. Wen Hu. Book, LAP LAMBERT Academic Publishing, ISBN: 978-3845409931.
 
 ## Refereed Journal Papers
+1. ``[Leafeon: Towards Accurate Sensing of Leaf Water Content for Protected Cropping, with mmWave Radar](https://ieeexplore.ieee.org/document/10884725)''. M. Cardamis, H. Jia, H. Qian, W. Chen, Y. Yan, O. Ghannoum, A. Quigley, CT Chou, and_**Wen Hu**_.  in IEEE Internet of Things Journal, doi: doi: 10.1109/JIOT.2025.3541976. Impact factor: 8.2.
 1. ``[Privacy-Preserving Probabilistic Data Encoding for IoT Data Analysis](https://ieeexplore.ieee.org/document/10693594)''.  Zakia Zaman, W. Xue, P. Gauravaram, _**Wen Hu**_, J. Jiang, and S. Jha.  in IEEE Transactions on Information Forensics and Security (TIFS), Impact factor: 6.3.
 1. ``[Biometrics-Based Authenticated Key Exchange with Multi-Factor Fuzzy Extractor](https://ieeexplore.ieee.org/document/10695102)''.  H. Tran, J. Hu, and _**Wen Hu**_.  in IEEE Transactions on Information Forensics and Security (TIFS), Impact factor: 6.3.
 1.  ``[VibMilk: Non-intrusive Milk Spoilage Detection via Smartphone Vibration](https://ieeexplore.ieee.org/document/10422771)''.  Y. Wu, W. Song, Y. Wang, D. Ma, W. Xu, M. Hassan, and _**Wen Hu**_.  in IEEE Internet of Things Journal, Impact factor: 10.6.
