@@ -10,7 +10,7 @@ I am working at the [SENS group](https://github.com/wenh77/sens/wiki), [CSE](htt
 ***
 ### NEWS:
 
-1. `16/02/2025` Paper accepted by IEEE Internet of Things Journal. ``[Leafeon: Towards Accurate Sensing of Leaf Water Content for Protected Cropping, with mmWave Radar](https://ieeexplore.ieee.org/document/10884725)''. M. Cardamis, H. Jia, H. Qian, W. Chen, Y. Yan, O. Ghannoum, A. Quigley, CT Chou, and_**Wen Hu**_.  in IEEE Internet of Things Journal, doi: doi: 10.1109/JIOT.2025.3541976. Impact factor: 8.2.
+1. `16/02/2025` Paper accepted by IEEE Internet of Things Journal. ``[Leafeon: Towards Accurate Sensing of Leaf Water Content for Protected Cropping, with mmWave Radar](https://ieeexplore.ieee.org/document/10884725)''. M. Cardamis, H. Jia, H. Qian, W. Chen, Y. Yan, O. Ghannoum, A. Quigley, CT Chou, and _**Wen Hu**_.  in IEEE Internet of Things Journal, doi: doi: 10.1109/JIOT.2025.3541976. Impact factor: 8.2.
 
 1. `25/01/2025` papers  (conditionally) accepted by ACM SenSys 25 and ACM CHI 2025.
 
