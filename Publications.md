@@ -8,7 +8,7 @@
 1. ``[MotionLeaf: Fine-grained Multi-Leaf Damped Vibration Monitoring for Plant Water Stress using Low-Cost mmWave Sensors](https://arxiv.org/abs/2410.03679)''. M. Cardamis, CT Chou, and _**Wen Hu**_.  Proc. ACM Interact. Mob. Wearable Ubiquitous Technol. (IMWUT) Ubicomp 2025 25 pages. CORE: A*.
 1. ``[3D Hand Pose Tracking with mmWave Radar](https://www.ewsn25.cs.kuleuven.be)''. C. Jiang, Y. Yan, Y. Wang, CT. Chou, 
 and _**Wen Hu**_. Proc. The 22nd International Conference on Embedded Wireless
-Systems and Networks 2025, 12 pages.  Acceptance rate 26%.
+Systems and Networks (EWSN 2025), 12 pages.  Acceptance rate 26%.
 1.  ``[HandID: Towards Unobtrusive Gesture-independent User Authentication on Smartphones using Vibration-based Hand Biometrics](https://dl.acm.org/doi/10.1145/3729489)''. Y. Wu, W. Song, CT Chou, J. Hu,
 and _**Wen Hu**_. Proc. ACM Interact. Mob. Wearable Ubiquitous Technol. (IMWUT) Ubicomp 2025 27 pages. CORE: A*.
 1.  ``[ LightLLM: A Versatile Large Language Model for Predictive Light Sensing](https://sensys.acm.org/2025)''. J. Hu, H. Jia, M. Hassan, L. Yao, B. Kusy, and  _**Wen Hu**_. in ACM Conference on Embedded Networked Sensor Systems (SenSys 25). Irvine, CA USA 2025. conditionally accepted. CORE: A*. Acceptance rate: 19%. (12 pages) 
