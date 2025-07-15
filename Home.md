@@ -27,7 +27,7 @@ Systems and Networks 2025, 12 pages.  Acceptance rate 26%.
 1. `01/07/2025`  Technical Program Committee member of the  [ACM/IEEE SenSys 2026](https://sensys.acm.org/2026/).
 
 
-1. `01/05/2025` Paper accepted by ACM Ubicomp 2025.  ``[HandID: Towards Unobtrusive Gesture-independent User Authentication on Smartphones using Vibration-based Hand Biometrics])''. Y. Wu, W. Song, CT Chou, J. Hu,
+1. `01/05/2025` Paper accepted by ACM Ubicomp 2025.  ``[HandID: Towards Unobtrusive Gesture-independent User Authentication on Smartphones using Vibration-based Hand Biometrics](https://dl.acm.org/doi/10.1145/3729489)''. Y. Wu, W. Song, CT Chou, J. Hu,
 and _**Wen Hu**_. Proc. ACM Interact. Mob. Wearable Ubiquitous Technol. (IMWUT) Ubicomp 2025 27 pages. CORE: A*.
 
 1. `15/03/2024` new MPhil students Hao Yu and Feiyue Ma Started.
