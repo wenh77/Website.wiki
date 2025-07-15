@@ -13,6 +13,7 @@
 
 1. Editor-in-Chief:  ACM Transactions on Sensor Networks (TOSN). 2024 -
 1. Editorial Board:  ACM Transactions on Sensor Networks (TOSN). 2016 - 2023
+1. Steering committee of ACM/IEEE SenSys, 2024 - 
 1. IoT Technical Board: Australian Computer Society (ACS) 2017 
 1. ACM IMWUT Vol 8/Ubicomp Distinguished Papers committee.  2025
 1. ACM SenSys Test of Time Award committee. 2016
