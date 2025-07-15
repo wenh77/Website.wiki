@@ -14,10 +14,12 @@
 1. Editor-in-Chief:  ACM Transactions on Sensor Networks (TOSN). 2024 -
 1. Editorial Board:  ACM Transactions on Sensor Networks (TOSN). 2016 - 2023
 1. IoT Technical Board: Australian Computer Society (ACS) 2017 
+1. ACM IMWUT Vol 8/Ubicomp Distinguished Papers committee.  2025
 1. ACM SenSys Test of Time Award committee. 2016
-1. Served on  the program and/or organising committee on the leading venues in sensor networks and mobile computing such as CPS-IoT Week 2020 (_**General Chair**_), IPSN 09/13 - 16/18-19/22/23 (_**TPC co-chair**_)/24, SenSys 07/13 - 19/21-24, SigCOMM 23, MobiSys 14/21-24, MobiCom 18, Web conference (WWW) 23 (_**TPC track co-chair**_), ICDCS 15/17/18/21, EWSN 16-17, 19, and IoTDI 17/18.
+1. Served on  the program and/or organising committee on the leading venues in sensor networks and mobile computing such as CPS-IoT Week 2020 (_**General Chair**_), IPSN 09/13 - 16/18-19/22/23 (_**TPC co-chair**_)/24, SenSys 07/13 - 19/21-26, SigCOMM 23, MobiSys 14/21-24, MobiCom 18, Web conference (WWW) 23 (_**TPC track co-chair**_), ICDCS 15/17/18/21, EWSN 16-17, 19, and IoTDI 17/18.
 
 ## Select Competitive Research Grants:
+* ARC linkage Project grant 2025 on ''Intelligent Transport for Vision-impaired Passengers with mmWave Sensors]'', Lead Chief Investigator, $488,000.00 (ARC) + $~120,000 over three years.  Partner Organisation: Peepsride.
 * ARC (Australia Research Council) Discovery Project grant 2022 on ``mmWave hand gesture sensor networks'', Lead Chief Investigator, ~$405,000 (ARC)  over three years.
 * ARC Discovery Project grant 2021 on ''Energy-Efficient Human-Sensing with Photovoltaic Internet-of-Things'', Chief Investigator, ~$340,000 (ARC)  over three years.
 * Future Food Systems CRC project on  ``IoT for smart indoor farming', Lead Chief Investigator, ~$1,000,000 over five years.
