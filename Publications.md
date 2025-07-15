@@ -5,7 +5,11 @@
 
 ## Select Recent (last 5 years) Publications
 
-1.  ``[HandID: Towards Unobtrusive Gesture-independent User Authentication on Smartphones using Vibration-based Hand Biometrics])''. Y. Wu, W. Song, CT Chou, J. Hu,
+1. ``[MotionLeaf: Fine-grained Multi-Leaf Damped Vibration Monitoring for Plant Water Stress using Low-Cost mmWave Sensors](https://arxiv.org/abs/2410.03679)''. M. Cardamis, CT Chou, and _**Wen Hu**_.  Proc. ACM Interact. Mob. Wearable Ubiquitous Technol. (IMWUT) Ubicomp 2025 25 pages. CORE: A*.
+1. ``[3D Hand Pose Tracking with mmWave Radar](https://www.ewsn25.cs.kuleuven.be)''. C. Jiang, Y. Yan, Y. Wang, CT. Chou, 
+and _**Wen Hu**_. Proc. The 22nd International Conference on Embedded Wireless
+Systems and Networks 2025, 12 pages.  Acceptance rate 26%.
+1.  ``[HandID: Towards Unobtrusive Gesture-independent User Authentication on Smartphones using Vibration-based Hand Biometrics](https://dl.acm.org/doi/10.1145/3729489)''. Y. Wu, W. Song, CT Chou, J. Hu,
 and _**Wen Hu**_. Proc. ACM Interact. Mob. Wearable Ubiquitous Technol. (IMWUT) Ubicomp 2025 27 pages. CORE: A*.
 1.  ``[ LightLLM: A Versatile Large Language Model for Predictive Light Sensing](https://sensys.acm.org/2025)''. J. Hu, H. Jia, M. Hassan, L. Yao, B. Kusy, and  _**Wen Hu**_. in ACM Conference on Embedded Networked Sensor Systems (SenSys 25). Irvine, CA USA 2025. conditionally accepted. CORE: A*. Acceptance rate: 19%. (12 pages) 
 1.  ``[Improving mmWave based Hand Hygiene monitoring through Beam Steering and Combining Techniques](https://sensys.acm.org/2025)''. I. Bamunusinghe,_**Wen Hu**_, M. Hassan, A. Khamis and E. Aboutanios. in ACM Conference on Embedded Networked Sensor Systems (SenSys 25). Irvine, CA USA 2025. conditionally accepted. CORE: A*. Acceptance rate: 19%. (12 pages) 
@@ -46,7 +50,8 @@ and _**Wen Hu**_. Proc. ACM Interact. Mob. Wearable Ubiquitous Technol. (IMWUT) 
 1. Book: “Resource Provisioning and Management in Hybrid Sensor Network”. Wen Hu. Book, LAP LAMBERT Academic Publishing, ISBN: 978-3845409931.
 
 ## Refereed Journal Papers
-1.  ``[HandID: Towards Unobtrusive Gesture-independent User Authentication on Smartphones using Vibration-based Hand Biometrics])''. Y. Wu, W. Song, CT Chou, J. Hu,
+1. ``[MotionLeaf: Fine-grained Multi-Leaf Damped Vibration Monitoring for Plant Water Stress using Low-Cost mmWave Sensors](https://arxiv.org/abs/2410.03679)''. M. Cardamis, CT Chou, and _**Wen Hu**_.  Proc. ACM Interact. Mob. Wearable Ubiquitous Technol. (IMWUT) Ubicomp 2025 25 pages. CORE: A*.
+1.  ``[HandID: Towards Unobtrusive Gesture-independent User Authentication on Smartphones using Vibration-based Hand Biometrics](https://dl.acm.org/doi/10.1145/3729489)''. Y. Wu, W. Song, CT Chou, J. Hu,
 1. ``[Leafeon: Towards Accurate Sensing of Leaf Water Content for Protected Cropping, with mmWave Radar](https://ieeexplore.ieee.org/document/10884725)''. M. Cardamis, H. Jia, H. Qian, W. Chen, Y. Yan, O. Ghannoum, A. Quigley, CT Chou, and_**Wen Hu**_.  in IEEE Internet of Things Journal, doi: doi: 10.1109/JIOT.2025.3541976. Impact factor: 8.2.
 1. ``[Privacy-Preserving Probabilistic Data Encoding for IoT Data Analysis](https://ieeexplore.ieee.org/document/10693594)''.  Zakia Zaman, W. Xue, P. Gauravaram, _**Wen Hu**_, J. Jiang, and S. Jha.  in IEEE Transactions on Information Forensics and Security (TIFS), Impact factor: 6.3.
 1. ``[Biometrics-Based Authenticated Key Exchange with Multi-Factor Fuzzy Extractor](https://ieeexplore.ieee.org/document/10695102)''.  H. Tran, J. Hu, and _**Wen Hu**_.  in IEEE Transactions on Information Forensics and Security (TIFS), Impact factor: 6.3.
@@ -126,6 +131,9 @@ and _**Wen Hu**_. Proc. ACM Interact. Mob. Wearable Ubiquitous Technol. (IMWUT) 
 1. "A Communication Paradigm for Hybrid Sensor/Actuator Networks", Wen Hu, Nirupama Bulusu, Sanjay Jha, International Journal of Wireless Information Networks, Volume 12, Issue 1, Jan 2005, Pages 47 - 59. Publisher: Springer Science+Business Media, Formerly Kluwer Academic Publishers. Invited paper.
 
 ## Refereed Full-length Conference/Workshop Papers
+1. ``[3D Hand Pose Tracking with mmWave Radar](https://www.ewsn25.cs.kuleuven.be)''. C. Jiang, Y. Yan, Y. Wang, CT. Chou, 
+and _**Wen Hu**_. Proc. The 22nd International Conference on Embedded Wireless
+Systems and Networks 2025, 12 pages.  Acceptance rate 26%.
 1.  ``[ LightLLM: A Versatile Large Language Model for Predictive Light Sensing](https://sensys.acm.org/2025)''. J. Hu, H. Jia, M. Hassan, L. Yao, B. Kusy, and  _**Wen Hu**_. in ACM Conference on Embedded Networked Sensor Systems (SenSys 25). Irvine, CA USA 2025. conditionally accepted. CORE: A*. Acceptance rate: 19%. (12 pages) 
 1.  ``[Improving mmWave based Hand Hygiene monitoring through Beam Steering and Combining Techniques](https://sensys.acm.org/2025)''. I. Bamunusinghe,_**Wen Hu**_, M. Hassan, A. Khamis and E. Aboutanios. in ACM Conference on Embedded Networked Sensor Systems (SenSys 25). Irvine, CA USA 2025. conditionally accepted. CORE: A*. Acceptance rate: 19%. (12 pages) 
 1. ``[A Taxonomy of Vision-based Multimodal Interfaces for Context Awareness: Context, Data, System, Applications and Challenges](https://chi2025.acm.org)''. Y. Hu, J.Tang, X. Gong, Z. Zhou, S. Zhang, D. Elvitigala, F. Mueller, _**Wen Hu**_ and, A. Quigley. in ACM conference on Human Factors in Computing Systems (CHI 25), Yokohama, Japan 2025. conditionally accepted. CORE: A*. Acceptance rate: 25%. (10 pages)
