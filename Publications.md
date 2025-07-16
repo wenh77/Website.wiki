@@ -51,7 +51,8 @@ and _**Wen Hu**_. Proc. ACM Interact. Mob. Wearable Ubiquitous Technol. (IMWUT) 
 
 ## Refereed Journal Papers
 1. ``[MotionLeaf: Fine-grained Multi-Leaf Damped Vibration Monitoring for Plant Water Stress using Low-Cost mmWave Sensors](https://arxiv.org/abs/2410.03679)''. M. Cardamis, CT Chou, and _**Wen Hu**_.  Proc. ACM Interact. Mob. Wearable Ubiquitous Technol. (IMWUT) Ubicomp 2025 25 pages. CORE: A*.
-1.  ``[HandID: Towards Unobtrusive Gesture-independent User Authentication on Smartphones using Vibration-based Hand Biometrics](https://dl.acm.org/doi/10.1145/3729489)''. Y. Wu, W. Song, CT Chou, J. Hu,
+1.  ``[HandID: Towards Unobtrusive Gesture-independent User Authentication on Smartphones using Vibration-based Hand Biometrics](https://dl.acm.org/doi/10.1145/3729489)''.  Y. Wu, W. Song, CT Chou, J. Hu,
+and _**Wen Hu**_. Proc. ACM Interact. Mob. Wearable Ubiquitous Technol. (IMWUT) Ubicomp 2025 27 pages. CORE: A*.
 1. ``[Leafeon: Towards Accurate Sensing of Leaf Water Content for Protected Cropping, with mmWave Radar](https://ieeexplore.ieee.org/document/10884725)''. M. Cardamis, H. Jia, H. Qian, W. Chen, Y. Yan, O. Ghannoum, A. Quigley, CT Chou, and_**Wen Hu**_.  in IEEE Internet of Things Journal, doi: doi: 10.1109/JIOT.2025.3541976. Impact factor: 8.2.
 1. ``[Privacy-Preserving Probabilistic Data Encoding for IoT Data Analysis](https://ieeexplore.ieee.org/document/10693594)''.  Zakia Zaman, W. Xue, P. Gauravaram, _**Wen Hu**_, J. Jiang, and S. Jha.  in IEEE Transactions on Information Forensics and Security (TIFS), Impact factor: 6.3.
 1. ``[Biometrics-Based Authenticated Key Exchange with Multi-Factor Fuzzy Extractor](https://ieeexplore.ieee.org/document/10695102)''.  H. Tran, J. Hu, and _**Wen Hu**_.  in IEEE Transactions on Information Forensics and Security (TIFS), Impact factor: 6.3.
