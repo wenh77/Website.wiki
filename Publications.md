@@ -132,6 +132,7 @@ and _**Wen Hu**_. Proc. ACM Interact. Mob. Wearable Ubiquitous Technol. (IMWUT) 
 1. "A Communication Paradigm for Hybrid Sensor/Actuator Networks", Wen Hu, Nirupama Bulusu, Sanjay Jha, International Journal of Wireless Information Networks, Volume 12, Issue 1, Jan 2005, Pages 47 - 59. Publisher: Springer Science+Business Media, Formerly Kluwer Academic Publishers. Invited paper.
 
 ## Refereed Full-length Conference/Workshop Papers
+1. ``[ParaStyleTTS: Toward Efficient and Robust Paralinguistic Style Control for Expressive Text-to-Speech Generation](https://arxiv.org/abs/2410.03679)''.  Haowei Lou, Hye-young Paik, _**Wen Hu**_ and Lina Yao. Proc. of the 34th ACM International Conference on Information and Knowledge Management (CIKM) 2025 10 pages. CORE: A. Acceptance rate: 27%.
 1. ``[3D Hand Pose Tracking with mmWave Radar](https://www.ewsn25.cs.kuleuven.be)''. C. Jiang, Y. Yan, Y. Wang, CT. Chou, 
 and _**Wen Hu**_. Proc. The 22nd International Conference on Embedded Wireless
 Systems and Networks 2025, 12 pages.  Acceptance rate 26%.
