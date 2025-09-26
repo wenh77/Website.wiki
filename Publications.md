@@ -4,7 +4,7 @@
 ## Here is the [citation report](http://www.cse.unsw.edu.au/~wenh/citation.txt) (obsolete) of my publications as [Google Scholar](http://scholar.google.com.au/citations?user=LKpTCwkAAAAJ&hl=en)(more recent).
 
 ## Select Recent (last 5 years) Publications
-
+1. ``[CARTS: Cooperative and Adaptive Resource Triggering and Stitching for 5G ISAC](https://sensys.acm.org/2026)''. C. Jiang, Y. Yan, Y. Wang, J. Hu, C. Chou and  _**Wen Hu**_. in ACM SenSys 26, 14 pages. CORE: A*. Acceptance rate: 19%.  (Conditionally accepted)
 1. ``[MotionLeaf: Fine-grained Multi-Leaf Damped Vibration Monitoring for Plant Water Stress using Low-Cost mmWave Sensors](https://arxiv.org/abs/2410.03679)''. M. Cardamis, CT Chou, and _**Wen Hu**_.  Proc. ACM Interact. Mob. Wearable Ubiquitous Technol. (IMWUT) Ubicomp 2025 25 pages. CORE: A*.
 1. ``[3D Hand Pose Tracking with mmWave Radar](https://www.ewsn25.cs.kuleuven.be)''. C. Jiang, Y. Yan, Y. Wang, CT. Chou, 
 and _**Wen Hu**_. Proc. The 22nd International Conference on Embedded Wireless
@@ -132,6 +132,9 @@ and _**Wen Hu**_. Proc. ACM Interact. Mob. Wearable Ubiquitous Technol. (IMWUT) 
 1. "A Communication Paradigm for Hybrid Sensor/Actuator Networks", Wen Hu, Nirupama Bulusu, Sanjay Jha, International Journal of Wireless Information Networks, Volume 12, Issue 1, Jan 2005, Pages 47 - 59. Publisher: Springer Science+Business Media, Formerly Kluwer Academic Publishers. Invited paper.
 
 ## Refereed Full-length Conference/Workshop Papers
+1. ``[CARTS: Cooperative and Adaptive Resource Triggering and Stitching for 5G ISAC](https://sensys.acm.org/2026)''. C. Jiang, Y. Yan, Y. Wang, J. Hu, C. Chou and  _**Wen Hu**_. in ACM SenSys 26, 14 pages. CORE: A*. Acceptance rate: 19%. (Conditionally accepted)
+1.   ``[Privacy-Preserving Smart Metering through Data Synthesis with Differential Privacy](https://buildsys.acm.org/2025)''.  Z. Zaman, P. Gauravaram, S. Jha and _**Wen Hu**_.  in the 12th ACM International Conference on Systems for Energy-Efficient Buildings, Cities, and Transportation (BuildSys 2025) 10 pages. Acceptance rate: 29%. 
+1.   ``[Bloom-LLM: Privacy-Preserving Large Language Model for Load Forecasting](https://buildsys25.hotcrp.com/paper/93)](https://buildsys.acm.org/2025)''.  Z. Zaman, P. Gauravaram, S. Jha and _**Wen Hu**_.  in the 12th ACM International Conference on Systems for Energy-Efficient Buildings, Cities, and Transportation (BuildSys 2025), 10 pages. Acceptance rate: 29%.
 1. ``[ParaStyleTTS: Toward Efficient and Robust Paralinguistic Style Control for Expressive Text-to-Speech Generation](https://arxiv.org/abs/2410.03679)''.  Haowei Lou, Hye-young Paik, _**Wen Hu**_ and Lina Yao. Proc. of the 34th ACM International Conference on Information and Knowledge Management (CIKM) 2025 10 pages. CORE: A. Acceptance rate: 27%.
 1. ``[3D Hand Pose Tracking with mmWave Radar](https://www.ewsn25.cs.kuleuven.be)''. C. Jiang, Y. Yan, Y. Wang, CT. Chou, 
 and _**Wen Hu**_. Proc. The 22nd International Conference on Embedded Wireless
