@@ -13,7 +13,7 @@ I am working at the [SENS group](https://github.com/wenh77/sens/wiki), [CSE](htt
 1. `27/09/2025` Papers (conditionally) accepted by ACM SenSys 26 and ACM BuildSys 25.  
 > *   ``[CARTS: Cooperative and Adaptive Resource Triggering and Stitching for 5G ISAC](https://sensys.acm.org/2026)''. C. Jiang, Y. Yan, Y. Wang, J. Hu, C. Chou and  _**Wen Hu**_. in ACM SenSys 26, CORE: A*. Acceptance rate: 19%.
 > *   ``[Privacy-Preserving Smart Metering through Data Synthesis with Differential Privacy](https://buildsys.acm.org/2025)''.  Z. Zaman, P. Gauravaram, S. Jha and _**Wen Hu**_.  in the 12th ACM International Conference on Systems for Energy-Efficient Buildings, Cities, and Transportation (BuildSys 2025). Acceptance rate: 29%.
-> *   ``[Bloom-LLM: Privacy-Preserving Large Language Model for Load Forecasting](https://buildsys25.hotcrp.com/paper/93)](https://buildsys.acm.org/2025)''.  Z. Zaman, P. Gauravaram, S. Jha and _**Wen Hu**_.  in the 12th ACM International Conference on Systems for Energy-Efficient Buildings, Cities, and Transportation (BuildSys 2025). Acceptance rate: 29%.
+> *   ``[Bloom-LLM: Privacy-Preserving Large Language Model for Load Forecasting](https://buildsys.acm.org/2025)''.  Z. Zaman, P. Gauravaram, S. Jha and _**Wen Hu**_.  in the 12th ACM International Conference on Systems for Energy-Efficient Buildings, Cities, and Transportation (BuildSys 2025). Acceptance rate: 29%.
 
 2. `26/09/2025` new MPhil student Harry Poulos started.
 
