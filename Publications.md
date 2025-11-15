@@ -4,7 +4,9 @@
 ## Here is the [citation report](http://www.cse.unsw.edu.au/~wenh/citation.txt) (obsolete) of my publications as [Google Scholar](http://scholar.google.com.au/citations?user=LKpTCwkAAAAJ&hl=en)(more recent).
 
 ## Select Recent (last 5 years) Publications
-1. ``[CARTS: Cooperative and Adaptive Resource Triggering and Stitching for 5G ISAC](https://sensys.acm.org/2026)''. C. Jiang, Y. Yan, Y. Wang, J. Hu, C. Chou and  _**Wen Hu**_. in ACM SenSys 26, 14 pages. CORE: A*. Acceptance rate: 19%.  (Conditionally accepted)
+1. ``[ParaMETA: Towards Learning Disentangled Paralinguistic Speaking Styles Representations From Speech](https://aaai.org/conference/aaai/aaai-26/))''. Haowei Lou, Helen Paik, _**Wen Hu**_ and Lina Yao, The 40th Annual AAAI Conference on Artificial Intelligence (AAAI-26), Singapore, CORE: A*. Acceptance rate: 17.6%.
+1.  ``[N^2LoS: Single-Tag mmWave Backscatter for Robust Non-Line-of-Sight Localization](https://arxiv.org/pdf/2505.08240)''.  Shi, Zhenguo, Yihe Yan, Yanxiang Wang, _**Wen Hu**_ and Chung Tung Chou.  IEEE Transactions on Mobile Computing (TMC). Impact factor: 9.2.
+1. ``[CARTS: Cooperative and Adaptive Resource Triggering and Stitching for 5G ISAC](https://sensys.acm.org/2026)''. C. Jiang, Y. Yan, Y. Wang, J. Hu, C. Chou and  _**Wen Hu**_. in ACM SenSys 26, 14 pages. CORE: A*. Acceptance rate: 19%.  
 1. ``[MotionLeaf: Fine-grained Multi-Leaf Damped Vibration Monitoring for Plant Water Stress using Low-Cost mmWave Sensors](https://arxiv.org/abs/2410.03679)''. M. Cardamis, CT Chou, and _**Wen Hu**_.  Proc. ACM Interact. Mob. Wearable Ubiquitous Technol. (IMWUT) Ubicomp 2025 25 pages. CORE: A*.
 1. ``[3D Hand Pose Tracking with mmWave Radar](https://www.ewsn25.cs.kuleuven.be)''. C. Jiang, Y. Yan, Y. Wang, CT. Chou, 
 and _**Wen Hu**_. Proc. The 22nd International Conference on Embedded Wireless
@@ -50,6 +52,7 @@ and _**Wen Hu**_. Proc. ACM Interact. Mob. Wearable Ubiquitous Technol. (IMWUT) 
 1. Book: “Resource Provisioning and Management in Hybrid Sensor Network”. Wen Hu. Book, LAP LAMBERT Academic Publishing, ISBN: 978-3845409931.
 
 ## Refereed Journal Papers
+1.  ``[N^2LoS: Single-Tag mmWave Backscatter for Robust Non-Line-of-Sight Localization](https://arxiv.org/pdf/2505.08240)''.  Shi, Zhenguo, Yihe Yan, Yanxiang Wang, _**Wen Hu**_ and Chung Tung Chou.  IEEE Transactions on Mobile Computing (TMC). Impact factor: 9.2.
 1. ``[MotionLeaf: Fine-grained Multi-Leaf Damped Vibration Monitoring for Plant Water Stress using Low-Cost mmWave Sensors](https://arxiv.org/abs/2410.03679)''. M. Cardamis, CT Chou, and _**Wen Hu**_.  Proc. ACM Interact. Mob. Wearable Ubiquitous Technol. (IMWUT) Ubicomp 2025 25 pages. CORE: A*.
 1.  ``[HandID: Towards Unobtrusive Gesture-independent User Authentication on Smartphones using Vibration-based Hand Biometrics](https://dl.acm.org/doi/10.1145/3729489)''.  Y. Wu, W. Song, CT Chou, J. Hu,
 and _**Wen Hu**_. Proc. ACM Interact. Mob. Wearable Ubiquitous Technol. (IMWUT) Ubicomp 2025 27 pages. CORE: A*.
@@ -132,6 +135,7 @@ and _**Wen Hu**_. Proc. ACM Interact. Mob. Wearable Ubiquitous Technol. (IMWUT) 
 1. "A Communication Paradigm for Hybrid Sensor/Actuator Networks", Wen Hu, Nirupama Bulusu, Sanjay Jha, International Journal of Wireless Information Networks, Volume 12, Issue 1, Jan 2005, Pages 47 - 59. Publisher: Springer Science+Business Media, Formerly Kluwer Academic Publishers. Invited paper.
 
 ## Refereed Full-length Conference/Workshop Papers
+1. ``[ParaMETA: Towards Learning Disentangled Paralinguistic Speaking Styles Representations From Speech](https://aaai.org/conference/aaai/aaai-26/))''. Haowei Lou, Helen Paik, _**Wen Hu**_ and Lina Yao, The 40th Annual AAAI Conference on Artificial Intelligence (AAAI-26), Singapore, CORE: A*. Acceptance rate: 17.6%.
 1. ``[CARTS: Cooperative and Adaptive Resource Triggering and Stitching for 5G ISAC](https://sensys.acm.org/2026)''. C. Jiang, Y. Yan, Y. Wang, J. Hu, C. Chou and  _**Wen Hu**_. in ACM SenSys 26, 14 pages. CORE: A*. Acceptance rate: 19%. (Conditionally accepted)
 1.   ``[Privacy-Preserving Smart Metering through Data Synthesis with Differential Privacy](https://buildsys.acm.org/2025)''.  Z. Zaman, P. Gauravaram, S. Jha and _**Wen Hu**_.  in the 12th ACM International Conference on Systems for Energy-Efficient Buildings, Cities, and Transportation (BuildSys 2025) 10 pages. Acceptance rate: 29%. 
 1.   ``[Bloom-LLM: Privacy-Preserving Large Language Model for Load Forecasting](https://buildsys.acm.org/2025)''.  Z. Zaman, P. Gauravaram, S. Jha and _**Wen Hu**_.  in the 12th ACM International Conference on Systems for Energy-Efficient Buildings, Cities, and Transportation (BuildSys 2025), 10 pages. Acceptance rate: 29%.
