@@ -13,7 +13,7 @@ I am working at the [SENS group](https://github.com/wenh77/sens/wiki), [CSE](htt
 1.  `15/11/2025` Successful grants.
 > * A new ARC Linkage Project proposal on ``[Battery-free IoT-Based Sensing and Control for Protected Cropping](https://dataportal.arc.gov.au/NCGP/Web/Grant/Grant/LP250100327)'' has been granted. 
 > * A new Marsden Fund Awards fast track grant proposal on ``[Light Signals: A New Communication System for Monitoring New Zealand's Remote Environments and Enhancing Safety.](https://www.royalsociety.org.nz/what-we-do/funds-and-opportunities/marsden/awarded-grants/marsden-fund-awards-2025/)'' has been granted. 
-> * A new [ARC Training Centre on Smart and Sustainable Horticulture](https://www.smarthorticulturecentre.com) project proposal on ``Automation and Energy-Aware Control for Microgreen Vertical Farms Using IoT and Large Language Models'' has been granted. 
+
 
 
 2. `13/11/2025` papers accepted by AAAI and IEEE Transactions on Mobile Computing.  
