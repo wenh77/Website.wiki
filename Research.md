@@ -21,7 +21,6 @@
 
 ## Select Competitive Research Grants:
 * ARC linkage Project grant 2025 on ``Battery-free IoT-Based Sensing and Control for Protected Cropping]'', Lead Chief Investigator, $526,826 (ARC) + $~130,000 over three years.  Partner Organisation: Vertical Patch.
-* Marsden Fund Awards fast track grant 2025 on ``Light Signals: A New Communication System for Monitoring New Zealand's Remote Environments and Enhancing Safety. Associate Investigator, NZ$360,000 (Marsden Fund)
 * ARC linkage Project grant 2025 on ''Intelligent Transport for Vision-impaired Passengers with mmWave Sensors]'', Lead Chief Investigator, $488,000.00 (ARC) + $~120,000 over three years.  Partner Organisation: Peepsride.
 * ARC (Australia Research Council) Discovery Project grant 2022 on ``mmWave hand gesture sensor networks'', Lead Chief Investigator, ~$405,000 (ARC)  over three years.
 * ARC Discovery Project grant 2021 on ''Energy-Efficient Human-Sensing with Photovoltaic Internet-of-Things'', Chief Investigator, ~$340,000 (ARC)  over three years.
