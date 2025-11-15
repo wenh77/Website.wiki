@@ -20,6 +20,8 @@
 1. Served on  the program and/or organising committee on the leading venues in sensor networks and mobile computing such as CPS-IoT Week 2020 (_**General Chair**_), IPSN 09/13 - 16/18-19/22/23 (_**TPC co-chair**_)/24, SenSys 07/13 - 19/21-26, SigCOMM 23, MobiSys 14/21-24, MobiCom 18, Web conference (WWW) 23 (_**TPC track co-chair**_), ICDCS 15/17/18/21, EWSN 16-17, 19, and IoTDI 17/18.
 
 ## Select Competitive Research Grants:
+* ARC linkage Project grant 2025 on ``Battery-free IoT-Based Sensing and Control for Protected Cropping]'', Lead Chief Investigator, $526,826 (ARC) + $~130,000 over three years.  Partner Organisation: Vertical Patch.
+* Marsden Fund Awards fast track grant 2025 on ``Light Signals: A New Communication System for Monitoring New Zealand's Remote Environments and Enhancing Safety. Associate Investigator, NZ$360,000 (Marsden Fund)
 * ARC linkage Project grant 2025 on ''Intelligent Transport for Vision-impaired Passengers with mmWave Sensors]'', Lead Chief Investigator, $488,000.00 (ARC) + $~120,000 over three years.  Partner Organisation: Peepsride.
 * ARC (Australia Research Council) Discovery Project grant 2022 on ``mmWave hand gesture sensor networks'', Lead Chief Investigator, ~$405,000 (ARC)  over three years.
 * ARC Discovery Project grant 2021 on ''Energy-Efficient Human-Sensing with Photovoltaic Internet-of-Things'', Chief Investigator, ~$340,000 (ARC)  over three years.
