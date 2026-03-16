@@ -12,7 +12,7 @@ I am working at the [SENS group](https://github.com/wenh77/sens/wiki), [CSE](htt
 
 1. `17/03/2026` Co-chair Technical Program Committee of the  [ACM/IEEE SenSys 2027](https://sensys.acm.org/2027/).
 
-1. `16/03/2026` Paper accepted by IEEE ICME  2025.  ``[Ambient2Hap: Rendering Haptic Feedback via Somatosensory Electrical Stimulation from Ambient Cues in Virtual Reality](https://2026.ieeeicme.org/)''.[9]	Y. Hu, X, Chen, X. Li, _**Wen Hu**_ and A. Quiley. Proc. of the IEEE International Conference on Multimedia & Expo (ICME 2026). CORE: A. Acceptance rate 28%.
+1. `16/03/2026` Paper accepted by IEEE ICME  2025.  ``[Ambient2Hap: Rendering Haptic Feedback via Somatosensory Electrical Stimulation from Ambient Cues in Virtual Reality](https://2026.ieeeicme.org/)''.	Y. Hu, X, Chen, X. Li, _**Wen Hu**_ and A. Quiley. Proc. of the IEEE International Conference on Multimedia & Expo (ICME 2026). CORE: A. Acceptance rate 28%.
 
 1. `01/03/2026` New HDR students Tianlang Zhang (PhD), Siru Chen (PhD) and Gezhang Song (MPhil) started.
 
