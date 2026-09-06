@@ -10,6 +10,13 @@ I am working at the [SENS group](https://github.com/wenh77/sens/wiki), [CSE](htt
 ***
 ### NEWS:
 
+1. `03/09/2026` Paper accepted by ACM SIGSPATIAL 2026.  ``[TopoBrick: Agentic Topology Sampling of Exogenous Variables for Zero-Shot Building IoT Forecasting](https://arxiv.org/pdf/2607.06349)''. Xiachong Lin, Du Yin, Arian Prabowo, Hao Xue, _**Wen Hu**_ , Imran Razzak, Matthew Amos, Sam Behrens, Flora D Salim, Proc. of 34th ACM SIGSPATIAL International Conference on Advances in Geographic Information Systems (SIGSPATIAL 2026). CORE: A. Acceptance rate 23%.
+
+
+1. `02/09/2026` Paper accepted by IEEE Sensors Journal.  ``[Millimeter-Wave Automotive Radar Standards, Deployments, Datasets, and Security: A Review](https://ieeexplore.ieee.org/document/11623380)''. R. Li, H. Li, I. Nirmal, Y. Yan, _**Wen Hu**_ and M. Hassan. in IEEE Sensors Journal, doi: 10.1109/JSEN.2026.3710592. Impact Factor: 4.5.
+
+1. `01/09/2026` Paper accepted by IEEE IoTJ.  ``[Solar Cell-Based Decoding of Color-Coded Visible Light Communication](https://ieeexplore.ieee.org/document/11598891)''. 	Yanxiang Wang, Yihe Yan, Jiawei Hu, Cheng Jiang, Mahbub Hassan, Ashraf Uddin, Brano Kusy, Weitao Xu and  _**Wen Hu**_. in IEEE Internet of Things Journal, vol. 13, no. 18, pp. 42198-42211, 15 Sept.15, 2026, doi: 10.1109/JIOT.2026.3710663. Impact Factor: 8.7.
+
 1. `17/03/2026` Co-chair Technical Program Committee of the  [ACM/IEEE SenSys 2027](https://sensys.acm.org/2027/).
 
 1. `16/03/2026` Paper accepted by IEEE ICME  2025.  ``[Ambient2Hap: Rendering Haptic Feedback via Somatosensory Electrical Stimulation from Ambient Cues in Virtual Reality](https://2026.ieeeicme.org/)''.	Y. Hu, X, Chen, X. Li, _**Wen Hu**_ and A. Quiley. Proc. of the IEEE International Conference on Multimedia & Expo (ICME 2026). CORE: A. Acceptance rate 28%.
@@ -22,12 +29,12 @@ I am working at the [SENS group](https://github.com/wenh77/sens/wiki), [CSE](htt
 > *   ``[ParaMETA: Towards Learning Disentangled Paralinguistic Speaking Styles Representations From Speech](https://aaai.org/conference/aaai/aaai-26/))''. Haowei Lou, Helen Paik, _**Wen Hu**_ and Lina Yao, The 40th Annual AAAI Conference on Artificial Intelligence (AAAI-26), Singapore, CORE: A*. Acceptance rate: 17.6%.
 > *   ``[N^2LoS: Single-Tag mmWave Backscatter for Robust Non-Line-of-Sight Localization](https://arxiv.org/pdf/2505.08240)''.  Shi, Zhenguo, Yihe Yan, Yanxiang Wang, _**Wen Hu**_ and Chung Tung Chou.  IEEE Transactions on Mobile Computing (TMC). Impact factor: 9.2.
 
-6. `27/09/2025` Papers (conditionally) accepted by ACM SenSys 26 and ACM BuildSys 25.  
+9. `27/09/2025` Papers (conditionally) accepted by ACM SenSys 26 and ACM BuildSys 25.  
 > *   ``[CARTS: Cooperative and Adaptive Resource Triggering and Stitching for 5G ISAC](https://sensys.acm.org/2026)''. C. Jiang, Y. Yan, Y. Wang, J. Hu, C. Chou and  _**Wen Hu**_. in ACM SenSys 26, CORE: A*. Acceptance rate: 19%.
 > *   ``[Privacy-Preserving Smart Metering through Data Synthesis with Differential Privacy](https://buildsys.acm.org/2025)''.  Z. Zaman, P. Gauravaram, S. Jha and _**Wen Hu**_.  in the 12th ACM International Conference on Systems for Energy-Efficient Buildings, Cities, and Transportation (BuildSys 2025). Acceptance rate: 29%.
 > *   ``[Bloom-LLM: Privacy-Preserving Large Language Model for Load Forecasting](https://buildsys.acm.org/2025)''.  Z. Zaman, P. Gauravaram, S. Jha and _**Wen Hu**_.  in the 12th ACM International Conference on Systems for Energy-Efficient Buildings, Cities, and Transportation (BuildSys 2025). Acceptance rate: 29%.
 
-7. `26/09/2025` new MPhil student Harry Poulos started.
+10. `26/09/2025` new MPhil student Harry Poulos started.
 
 1. `08/08/2025` Paper accepted by ACM CIKM 2025.  ``[ParaStyleTTS: Toward Efficient and Robust Paralinguistic Style Control for Expressive Text-to-Speech Generation](https://arxiv.org/abs/2410.03679)''.  Haowei Lou, Hye-young Paik, _**Wen Hu**_ and Lina Yao. Proc.  The 34th ACM International Conference on Information and Knowledge Management (CIKM) 2025 10 pages. CORE: A. Acceptance rate: 27%
 
@@ -62,14 +69,14 @@ and _**Wen Hu**_. Proc. ACM Interact. Mob. Wearable Ubiquitous Technol. (IMWUT) 
 > *  ``[A Taxonomy of Vision-based Multimodal Interfaces for Context Awareness: Context, Data, System, Applications and Challenges](https://chi2025.acm.org)''. Y. Hu, J.Tang, X. Gong, Z. Zhou, S. Zhang, D. Elvitigala, F. Mueller, _**Wen Hu**_ and, A. Quigley,. in ACM CHI 25,  conditionally accepted, CORE: A*. Acceptance rate: 25%.
 
 
-19. `21/09/2024` Papers accepted by ACM SenSys 24 (conditionally) and IEEE Transactions on Information Forensics and Security.
+22. `21/09/2024` Papers accepted by ACM SenSys 24 (conditionally) and IEEE Transactions on Information Forensics and Security.
 
 > *   ``[ High-Speed Passive Visible Light Communication with Event
   Cameras and Digital Micro-Mirrors](https://sensys.acm.org/2024)''. Y. Wang,   Y. Shen, K. Xu,  M. Hassan, G. Zhao, C. Xu,  and  _**Wen Hu**_. in ACM SenSys 24, CORE: A*. Acceptance rate: 19%.
 > *   ``[Privacy-Preserving Probabilistic Data Encoding for IoT Data Analysis](https://ieeexplore.ieee.org/document/10693594)''.  Zakia Zaman, W. Xue, P. Gauravaram, _**Wen Hu**_, J. Jiang, and S. Jha.  in IEEE Transactions on Information Forensics and Security (TIFS), Impact factor: 6.3.
 > *   ``[Biometrics-Based Authenticated Key Exchange with Multi-Factor Fuzzy Extractor](https://ieeexplore.ieee.org/document/10695102)''.  H. Tran, J. Hu, and _**Wen Hu**_.  in IEEE Transactions on Information Forensics and Security (TIFS), Impact factor: 6.3.
 
-20. `01/06/2024` Technical Program Committee member of the  [22nd ACM SenSys](https://sensys.acm.org/2024/).
+23. `01/06/2024` Technical Program Committee member of the  [22nd ACM SenSys](https://sensys.acm.org/2024/).
 
 1. `18/05/2024` Best paper runner up award [_LiDARSpectra_: Indoor Spectral Mapping with Low-cost LiDARs](https://ipsn.acm.org/2024/awards.html)''.  J. Hu, Y. Wang, H. Jia, C. Jiang, M. Hassan, B. Kusy, _**Wen Hu**_. in ACM/IEEE IPSN 24,
 
@@ -84,7 +91,7 @@ and _**Wen Hu**_. Proc. ACM Interact. Mob. Wearable Ubiquitous Technol. (IMWUT) 
 )''.  Y. Wu, W. Song, Y. Wang, D. Ma, W. Xu, M. Hassan, and _**Wen Hu**_.  in IEEE Internet of Things Journal, Impact factor: 10.6.
 > *   ``[Machine Vision based Plant Height Estimation for Protected Crop Facilities](https://www.sciencedirect.com/science/article/pii/S0168169924000607)''.  N. Jayasuriyaa, Y. Guo, _**Wen Hu**_, and Oula Ghannouma . in Computers and Electronics in Agriculture (Elsevier). Impact factor: 8.3.
 
-26. `05/01/2024` Paper accepted by IEEE Internet of Things Journal. ``[WiFi2Radar: Orientation Independent Single Receiver WiFi Sensing via WiFi to Radar Translation](https://ieeexplore.ieee.org/document/10380216)''.  I. Nirmal, A. Khamis, M. Hassan, _**Wen Hu**_, R. Li and A. Kalyanaraman. in IEEE Internet of Things Journal, doi: 10.1109/JIOT.2023.3349378. Impact factor: 10.6.
+29. `05/01/2024` Paper accepted by IEEE Internet of Things Journal. ``[WiFi2Radar: Orientation Independent Single Receiver WiFi Sensing via WiFi to Radar Translation](https://ieeexplore.ieee.org/document/10380216)''.  I. Nirmal, A. Khamis, M. Hassan, _**Wen Hu**_, R. Li and A. Kalyanaraman. in IEEE Internet of Things Journal, doi: 10.1109/JIOT.2023.3349378. Impact factor: 10.6.
 1. `01/10/2023` Paper accepted by ACM Ubicomp 2023.  ``[Iris: Passive Visible Light Positioning Using Light Spectral Information](https://dl.acm.org/doi/abs/10.1145/3596264)''. Jiawei Hu, Yanxiang Wang, Hong Jia, _**Wen Hu**_, Mahbub Hassan, Brano Kusy, Ashraf Uddin, Moustafa Youssef. Proc. ACM Interact. Mob. Wearable Ubiquitous Technol. (IMWUT) Ubicomp 2023 28 pages. CORE: A*.
 1. `01/10/2023` Paper accepted by ACM Ubicomp 2023.  ``[MicroCam: Leveraging Smartphone Microscope Camera for Context-Aware Contact Surface Sensing](https://dl.acm.org/doi/abs/10.1145/3596264)''. Yongquan Hu, Hui-Shyong Yeo, Mingyue Yuan, Haoran Fan, Don Samitha Elvitigala, _**Wen Hu**_, Aaron Quigley.  Proc. ACM Interact. Mob. Wearable Ubiquitous Technol. (IMWUT) Ubicomp 2023 21 pages. CORE: A*.
 1. `25/09/2023` Technical Program Committee member of the  [22nd ACM/IEEE IPSN 24](https://ipsn.acm.org).
