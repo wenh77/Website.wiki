@@ -45,6 +45,7 @@ and _**Wen Hu**_. Proc. ACM Interact. Mob. Wearable Ubiquitous Technol. (IMWUT) 
 1. Book: “Resource Provisioning and Management in Hybrid Sensor Network”. Wen Hu. Book, LAP LAMBERT Academic Publishing, ISBN: 978-3845409931.
 
 ## Refereed Journal Papers
+1.  ``[Speech2Pro: Speech-driven in-situ projection authoring for stage performance](https://doi.org/10.1016/j.ijhcs.2026.103949)''. Yongquan Hu, Junyan Zhang, Zhao Wei, Yang Shi, _**Wen Hu**_, Nan Cao, and Aaron Quigley, International Journal of Human-Computer Studies (Elsevier). Volume 219, 2027, Impact Factor: 6.0.
 1. ``[Millimeter-Wave Automotive Radar Standards, Deployments, Datasets, and Security: A Review](https://ieeexplore.ieee.org/document/11623380)''. R. Li, H. Li, I. Nirmal, Y. Yan, _**Wen Hu**_ and M. Hassan. in IEEE Sensors Journal, doi: 10.1109/JSEN.2026.3710592. Impact Factor: 4.5.
 1. ``[Solar Cell-Based Decoding of Color-Coded Visible Light Communication](https://ieeexplore.ieee.org/document/11598891)''. 	Yanxiang Wang, Yihe Yan, Jiawei Hu, Cheng Jiang, Mahbub Hassan, Ashraf Uddin, Brano Kusy, Weitao Xu and  _**Wen Hu**_. in IEEE Internet of Things Journal, vol. 13, no. 18, pp. 42198-42211, 15 Sept.15, 2026, doi: 10.1109/JIOT.2026.3710663. Impact Factor: 8.7.
 1.  ``[N^2LoS: Single-Tag mmWave Backscatter for Robust Non-Line-of-Sight Localization](https://arxiv.org/pdf/2505.08240)''.  Shi, Zhenguo, Yihe Yan, Yanxiang Wang, _**Wen Hu**_ and Chung Tung Chou.  IEEE Transactions on Mobile Computing (TMC). Impact factor: 9.2.
