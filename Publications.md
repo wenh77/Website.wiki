@@ -4,6 +4,10 @@
 ## Here is the [citation report](http://www.cse.unsw.edu.au/~wenh/citation.txt) (obsolete) of my publications as [Google Scholar](http://scholar.google.com.au/citations?user=LKpTCwkAAAAJ&hl=en)(more recent).
 
 ## Select Recent (last 5 years) Publications
+
+
+1.  ``[AsyTO: Asymmetric Temporal Operator for Parameter-Efficient Multivariate Time Series Forecasting](https://arxiv.org/abs/2608.16098)''. X. Lin, Y. Du, X. Hao, _**Wen Hu**_,, I. Razzak,  A. Prabowo,  M. Amos and F. D. Salim, The 41st Annual AAAI Conference on Artificial Intelligence (AAAI-27), Montréal, Canada, CORE: A*. Acceptance rate: 13.2%.
+1. ``[PULSE: A Broadcast-Envelope Downlink for Low-Power 6G Devices](https://2027.nines-conference.org)''. Y Yan, C. Jiang, Y. Wang, C T Chou, and _**Wen Hu**_, The 2nd International Conference on New Ideas in Networked Systems (NINeS 2027)  Acceptance rate: 25.4%.
 1. ``[ParaMETA: Towards Learning Disentangled Paralinguistic Speaking Styles Representations From Speech](https://aaai.org/conference/aaai/aaai-26/))''. Haowei Lou, Helen Paik, _**Wen Hu**_ and Lina Yao, The 40th Annual AAAI Conference on Artificial Intelligence (AAAI-26), Singapore, CORE: A*. Acceptance rate: 17.6%.
 1.  ``[N^2LoS: Single-Tag mmWave Backscatter for Robust Non-Line-of-Sight Localization](https://arxiv.org/pdf/2505.08240)''.  Shi, Zhenguo, Yihe Yan, Yanxiang Wang, _**Wen Hu**_ and Chung Tung Chou.  IEEE Transactions on Mobile Computing (TMC). Impact factor: 9.2.
 1. ``[CARTS: Cooperative and Adaptive Resource Triggering and Stitching for 5G ISAC](https://sensys.acm.org/2026)''. C. Jiang, Y. Yan, Y. Wang, J. Hu, C. Chou and  _**Wen Hu**_. in ACM SenSys 26, 14 pages. CORE: A*. Acceptance rate: 19%.  
@@ -45,6 +49,7 @@ and _**Wen Hu**_. Proc. ACM Interact. Mob. Wearable Ubiquitous Technol. (IMWUT) 
 1. Book: “Resource Provisioning and Management in Hybrid Sensor Network”. Wen Hu. Book, LAP LAMBERT Academic Publishing, ISBN: 978-3845409931.
 
 ## Refereed Journal Papers
+1.  ``[SenseAll: A Cross-Signal Foundation Model for Versatile Wireless Sensing](https://ieeexplore.ieee.org/document/11831208)''.H. He,  C T Chou, _**Wen Hu**_, M. Hassan, R. Fan, H. Hu, J. Yang, Jian and J. Xu, IEEE Transactions on Wireless Communications (TWC).  doi: 10.1109/TWC.2026.3760868. Impact Factor: 10.3.
 1.  ``[Speech2Pro: Speech-driven in-situ projection authoring for stage performance](https://doi.org/10.1016/j.ijhcs.2026.103949)''. Yongquan Hu, Junyan Zhang, Zhao Wei, Yang Shi, _**Wen Hu**_, Nan Cao, and Aaron Quigley, International Journal of Human-Computer Studies (Elsevier). Volume 219, 2027, Impact Factor: 6.0.
 1. ``[Millimeter-Wave Automotive Radar Standards, Deployments, Datasets, and Security: A Review](https://ieeexplore.ieee.org/document/11623380)''. R. Li, H. Li, I. Nirmal, Y. Yan, _**Wen Hu**_ and M. Hassan. in IEEE Sensors Journal, doi: 10.1109/JSEN.2026.3710592. Impact Factor: 4.5.
 1. ``[Solar Cell-Based Decoding of Color-Coded Visible Light Communication](https://ieeexplore.ieee.org/document/11598891)''. 	Yanxiang Wang, Yihe Yan, Jiawei Hu, Cheng Jiang, Mahbub Hassan, Ashraf Uddin, Brano Kusy, Weitao Xu and  _**Wen Hu**_. in IEEE Internet of Things Journal, vol. 13, no. 18, pp. 42198-42211, 15 Sept.15, 2026, doi: 10.1109/JIOT.2026.3710663. Impact Factor: 8.7.
@@ -131,6 +136,8 @@ and _**Wen Hu**_. Proc. ACM Interact. Mob. Wearable Ubiquitous Technol. (IMWUT) 
 1. "A Communication Paradigm for Hybrid Sensor/Actuator Networks", Wen Hu, Nirupama Bulusu, Sanjay Jha, International Journal of Wireless Information Networks, Volume 12, Issue 1, Jan 2005, Pages 47 - 59. Publisher: Springer Science+Business Media, Formerly Kluwer Academic Publishers. Invited paper.
 
 ## Refereed Full-length Conference/Workshop Papers
+1.  ``[AsyTO: Asymmetric Temporal Operator for Parameter-Efficient Multivariate Time Series Forecasting](https://arxiv.org/abs/2608.16098)''. X. Lin, Y. Du, X. Hao, _**Wen Hu**_,, I. Razzak,  A. Prabowo,  M. Amos and F. D. Salim, The 41st Annual AAAI Conference on Artificial Intelligence (AAAI-27), Montréal, Canada, CORE: A*. Acceptance rate: 13.2%.
+1. ``[PULSE: A Broadcast-Envelope Downlink for Low-Power 6G Devices](https://2027.nines-conference.org)''. Y Yan, C. Jiang, Y. Wang, C T Chou, and _**Wen Hu**_, The 2nd International Conference on New Ideas in Networked Systems (NINeS 2027)  Acceptance rate: 25.4%.
 1.   ``[TopoBrick: Agentic Topology Sampling of Exogenous Variables for Zero-Shot Building IoT Forecasting](https://arxiv.org/pdf/2607.06349)''. Xiachong Lin, Du Yin, Arian Prabowo, Hao Xue, _**Wen Hu**_ , Imran Razzak, Matthew Amos, Sam Behrens, Flora D Salim, Proc. of 34th ACM SIGSPATIAL International Conference on Advances in Geographic Information Systems (SIGSPATIAL 2026). CORE: A. Acceptance rate 23%.
 1. ``[Ambient2Hap: Rendering Haptic Feedback via Somatosensory Electrical Stimulation from Ambient Cues in Virtual Reality](https://2026.ieeeicme.org/)''. Y. Hu, X, Chen, X. Li, _**Wen Hu**_ and A. Quiley. Proc. of the IEEE International Conference on Multimedia & Expo (ICME 2026). CORE: A. Acceptance rate 28%.
 1. ``[ParaMETA: Towards Learning Disentangled Paralinguistic Speaking Styles Representations From Speech](https://aaai.org/conference/aaai/aaai-26/))''. Haowei Lou, Helen Paik, _**Wen Hu**_ and Lina Yao, The 40th Annual AAAI Conference on Artificial Intelligence (AAAI-26), Singapore, CORE: A*. Acceptance rate: 17.6%.
