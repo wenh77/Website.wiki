@@ -17,7 +17,7 @@
 1. IoT Technical Board: Australian Computer Society (ACS) 2017 
 1. ACM IMWUT Vol 8/Ubicomp Distinguished Papers committee.  2025
 1. ACM SenSys Test of Time Award committee. 2016
-1. Served on  the program and/or organising committee on the leading venues in sensor networks and mobile computing such as CPS-IoT Week 2020 (_**General Chair**_), IPSN 09/13 - 16/18-19/22/23 (_**TPC co-chair**_)/24, SenSys 07/13 - 19/21-26/27 (_**TPC co-chair**_), SigCOMM 23, MobiSys 14/21-24, MobiCom 18, Web conference (WWW) 23 (_**TPC track co-chair**_), ICDCS 15/17/18/21, EWSN 16-17, 19, and IoTDI 17/18.
+1. Served on  the program and/or organising committee on the leading venues in sensor networks and mobile computing such as CPS-IoT Week 2020 (_**General Chair**_), IPSN 09/13 - 16/18-19/22/23 (_**TPC co-chair**_)/24, SenSys 07/13 - 19/21-26/27 (_**TPC co-chair**_), SigCOMM 23/27, MobiSys 14/21-24, MobiCom 18, Web conference (WWW) 23 (_**TPC track co-chair**_), ICDCS 15/17/18/21, EWSN 16-17, 19, and IoTDI 17/18.
 
 ## Select Competitive Research Grants:
 * ARC linkage Project grant 2025 on ``Battery-free IoT-Based Sensing and Control for Protected Cropping]'', Lead Chief Investigator, $526,826 (ARC) + $~130,000 over three years.  Partner Organisation: Vertical Patch.
